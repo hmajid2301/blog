@@ -54,12 +54,8 @@ tagline = "a personal corner of the web"
 subtitle = "Backend software engineer 💻, Linux enthusiast 🐧 and village cricketer 🏏"
 
 [[params.socialIcons]]
-name = "gitlab"
-url = "https://gitlab.com/hmajid2301"
-
-[[params.socialIcons]]
-name = "github"
-url = "https://github.com/hmajid2301"
+name = "forgejo"
+url = "https://forgejo.haseebmajid.dev/hmajid2301"
 
 [[params.socialIcons]]
 name = "mastodon"
@@ -74,7 +70,7 @@ name = "youtube"
 url = "https://www.youtube.com/@Majiy00"
 
 [params.editPost]
-URL = "https://gitlab.com/hmajid2301/blog/-/blob/main/content"
+URL = "https://forgejo.haseebmajid.dev/hmajid2301/blog/src/branch/main/content"
 appendFilePath = true
 
 [taxonomies]

@@ -7,7 +7,7 @@
     - Nix
     - NixOS
   site: ""
-  repo: https://gitlab.com/hmajid2301/nixicle
+  repo: https://forgejo.haseebmajid.dev/hmajid2301/nixicle
   tag: nixicle
 
 - name: Banter Bus
@@ -19,7 +19,7 @@
     - Postgres
     - k3s
   site: https://banterbus.games
-  repo: https://gitlab.com/hmajid2301/banterbus
+  repo: https://forgejo.haseebmajid.dev/hmajid2301/banterbus
   tag: banterbus
 
 - name: LettuceGo
@@ -30,7 +30,7 @@
     - Postgres
     - HTMX
   site: ""
-  repo: https://gitlab.com/hmajid2301/lettucego
+  repo: https://forgejo.haseebmajid.dev/hmajid2301/lettucego
   tag: lettucego
 
 - name: OptiNix
@@ -39,5 +39,5 @@
   stack:
     - Go
   site: ""
-  repo: https://gitlab.com/hmajid2301/optinix
+  repo: https://forgejo.haseebmajid.dev/hmajid2301/optinix
   tag: optinix

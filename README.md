@@ -9,7 +9,7 @@ This site also has all of my talks and the slides for them! You can find them on
 
 ## Slides
 
-Slide sources live in the separate [slides repository](https://gitlab.com/hmajid2301/slides),
+Slide sources live in the separate [slides repository](https://forgejo.haseebmajid.dev/hmajid2301/slides),
 using Reveal.js and Slidev, published at `https://slides.haseebmajid.dev/`.
 Decks are grouped under `content/slides/<topic>/<YYYY-MM-DD>-<event>/` there,
 with reusable Slidev components in `content/slides/slidev-shared/`.

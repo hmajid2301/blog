@@ -2,7 +2,7 @@
 # Groups render in this order. Each item: key, value, optional url, optional note (comment).
 # Set `list = true` on a group to render it as `name = [ a b c ];`.
 
-source = "https://gitlab.com/hmajid2301/nixicle"
+source = "https://forgejo.haseebmajid.dev/hmajid2301/nixicle"
 
 [[groups]]
 name = "hardware"
@@ -32,7 +32,7 @@ items = [
 [[groups]]
 name = "programs"
 items = [
-  { key = "editor", value = "neovim", url = "https://gitlab.com/hmajid2301/nixicle/-/tree/main/modules/aspects/cli/editors/neovim", note = "my config" },
+  { key = "editor", value = "neovim", url = "https://forgejo.haseebmajid.dev/hmajid2301/nixicle/src/branch/main/modules/aspects/cli/editors/neovim", note = "my config" },
   { key = "terminal", value = "ghostty", url = "https://ghostty.org/" },
   { key = "shell", value = "fish", url = "https://fishshell.com/" },
   { key = "prompt", value = "starship", url = "https://starship.rs/" },
