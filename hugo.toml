@@ -117,8 +117,17 @@ baseName = "_redirects"
 isPlainText = true
 notAlternative = true
 
+[mediaTypes."text/sws"]
+suffixes = ["toml"]
+
+[outputFormats.SWS]
+mediaType = "text/sws"
+baseName = "sws"
+isPlainText = true
+notAlternative = true
+
 [outputs]
-home = ["HTML", "RSS", "JSON", "Redirects"]
+home = ["HTML", "RSS", "JSON", "Redirects", "SWS"]
 
 [markup.goldmark.renderer]
 unsafe = true

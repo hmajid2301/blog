@@ -72,3 +72,4 @@ content/posts/**/source_code/**/android/app/debug.keystore
 
 # Licensed MonoLisa webfont: fetched by scripts/fetch-monolisa.sh, never committed (EULA).
 /static/fonts/monolisa/
+/.fly/

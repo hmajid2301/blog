@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!.fly/sws.toml
+!public/
+!public/**
+public/sws.toml

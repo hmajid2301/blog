@@ -2,16 +2,16 @@
 # Fetch the licensed MonoLisa webfont from the private nixicle-assets repo into
 # static/fonts/monolisa/ (gitignored). The EULA forbids committing it to this public repo.
 #
-# CI: authenticates with CI_JOB_TOKEN (blog is on nixicle-assets' job token allowlist).
+# CI: authenticates with NIXICLE_ASSETS_TOKEN (read-only renovate-bot token).
 # Local: uses your SSH key. Without access the site falls back to ui-monospace.
 set -euo pipefail
 
 dest="static/fonts/monolisa"
 ref="${MONOLISA_REF:-main}"
-if [ -n "${CI_JOB_TOKEN:-}" ]; then
-  repo="https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab.com/hmajid2301/nixicle-assets.git"
+if [ -n "${NIXICLE_ASSETS_TOKEN:-}" ]; then
+  repo="https://renovate-bot:${NIXICLE_ASSETS_TOKEN}@forgejo.haseebmajid.dev/hmajid2301/nixicle-assets.git"
 else
-  repo="git@gitlab.com:hmajid2301/nixicle-assets.git"
+  repo="ssh://git@git.haseebmajid.dev:2222/hmajid2301/nixicle-assets.git"
 fi
 
 tmp="$(mktemp -d)"

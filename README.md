@@ -41,11 +41,12 @@ task build
 
 ## Deployment
 
-This site is deployed with GitLab Pages via `.gitlab-ci.yml`.
+This site is deployed to Fly (`haseebmajid-sites`) by `.forgejo/workflows/deploy.yml`
+on every push to `main`.
 
-- Default branch deployments publish the Hugo `public/` directory as a Pages artifact.
-- The deploy job uses `HUGO_BASEURL` if it is set in CI/CD variables.
-- Otherwise it falls back to `https://haseebmajid.dev/`.
+- The image is static-web-server serving `public/`, configured by `sws.toml`, which Hugo
+  generates from `data/redirects.toml` (`layouts/home.sws`).
+- Secrets: `FLY_API_TOKEN` (deploy token for the app) and `NIXICLE_ASSETS_TOKEN` (read-only, for MonoLisa).
 
 ### New Content
 

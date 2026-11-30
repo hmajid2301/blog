@@ -1,0 +1,48 @@
+{{- $r := hugo.Data.redirects -}}
+{{- $base := strings.TrimRight "/" $r.base_url -}}
+# static-web-server config for Fly, generated from data/redirects.toml.
+[general]
+root = "/srv/blog"
+host = "0.0.0.0"
+port = 8080
+page404 = "/srv/blog/404.html"
+compression-static = true
+health = true
+
+[[advanced.redirects]]
+host = "www.haseebmajid.dev"
+source = "/{**}"
+destination = "https://haseebmajid.dev/$1"
+kind = 301
+
+[[advanced.redirects]]
+host = "talks.haseebmajid.dev"
+source = "/{**}"
+destination = "{{ $base }}/$1"
+kind = 301
+{{ range $r.decks }}
+{{- $old := .old }}
+{{- $new := printf "%s/%s/" $base .new }}
+{{- range slice "" "/" }}
+[[advanced.redirects]]
+source = "/slides/{{ $old }}{{ . }}"
+destination = "{{ $new }}"
+kind = 301
+{{ end }}
+[[advanced.redirects]]
+source = "/slides/{{ $old }}/{**}"
+destination = "{{ $new }}$1"
+kind = 301
+{{ end }}
+{{- range slice "/slides" "/slides/" }}
+[[advanced.redirects]]
+source = "{{ . }}"
+destination = "{{ $base }}/"
+kind = 301
+{{ end }}
+{{- range $r.paths }}
+[[advanced.redirects]]
+source = "{{ .old }}"
+destination = "{{ .new }}"
+kind = 301
+{{ end -}}

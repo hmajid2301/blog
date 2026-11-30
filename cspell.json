@@ -170,6 +170,8 @@
     "bitwarden",
     "mullvad",
     "Mullvad",
-    "atuin"
+    "atuin",
+    "forgejo",
+    "flyctl"
   ]
 }

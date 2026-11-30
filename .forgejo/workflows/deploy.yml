@@ -1,0 +1,37 @@
+name: Deploy
+on:
+  push:
+    branches: [main]
+  pull_request: {}
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch: {}
+concurrency:
+  group: deploy-${{ forgejo.ref }}
+  cancel-in-progress: ${{ forgejo.ref != 'refs/heads/main' }}
+jobs:
+  build:
+    runs-on: nix
+    env:
+      NIXICLE_ASSETS_TOKEN: ${{ secrets.NIXICLE_ASSETS_TOKEN }}
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: nix develop -c ./scripts/fetch-monolisa.sh
+      - run: nix develop -c hugo --printPathWarnings 2>&1 | tee build.log; test ${PIPESTATUS[0]} -eq 0
+      - run: "! grep -E 'ERROR|deprecated' build.log"
+      - run: |
+          test -s public/index.html
+          test -s public/fonts/monolisa/woff2/0-normal.woff2
+          test -s public/sws.toml
+          mkdir -p .fly && mv public/sws.toml .fly/sws.toml
+      - if: forgejo.ref == 'refs/heads/main'
+        run: >-
+          nix develop -c find public -type f -regextype posix-extended
+          -regex '.*\.(html|css|js|json|xml|svg|txt|map)'
+          -exec gzip -kf9 {} + -exec brotli -kf {} +
+      - if: forgejo.ref == 'refs/heads/main'
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+        run: nix run nixpkgs#flyctl -- deploy --remote-only --ha=false
