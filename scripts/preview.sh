@@ -30,8 +30,13 @@ case ${1:-} in
 publish)
   s=$(slug "$2")
   test -s "$3/index.html"
-  wake
-  tar -C "$3" -czf - . | remote "set -e; rm -fr $root/.new-$s; mkdir -p $root/.new-$s; tar -xzf - -C $root/.new-$s; rm -fr $root/$s; mv $root/.new-$s $root/$s"
+  for attempt in 1 2 3; do
+    wake
+    tar -C "$3" -czf - . | remote "set -e; rm -fr $root/.new-$s; mkdir -p $root/.new-$s; tar -xzf - -C $root/.new-$s; rm -fr $root/$s; mv $root/.new-$s $root/$s" && exit 0
+    echo "upload attempt $attempt failed" >&2
+    sleep 30
+  done
+  exit 1
   ;;
 remove)
   s=$(slug "$2")
