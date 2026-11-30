@@ -138,6 +138,7 @@
             resvg
             jq
             brotli
+            flyctl
             gzip
             python3
             go-task
