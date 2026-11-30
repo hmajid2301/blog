@@ -6,13 +6,12 @@ on:
     - cron: "30 3 * * *"
 concurrency:
   group: preview-${{ forgejo.event.pull_request.number || 'prune' }}
-  cancel-in-progress: ${{ forgejo.event.action != 'closed' && forgejo.event.action != 'unlabeled' }}
+  cancel-in-progress: ${{ forgejo.event.action != 'closed' }}
 jobs:
   publish:
     if: >-
       forgejo.event_name == 'pull_request'
       && forgejo.event.action != 'closed'
-      && forgejo.event.action != 'unlabeled'
       && contains(forgejo.event.pull_request.labels.*.name, 'preview')
     runs-on: nix
     env:
@@ -30,7 +29,7 @@ jobs:
       - run: rm -f public/sws.toml public/_redirects
       - run: nix develop -c ./scripts/preview.sh publish "$PR" public
       - run: curl -fsS -o /dev/null "https://haseebmajid.dev/preview/pr-$PR/"
-      - if: forgejo.event.action == 'labeled'
+      - if: forgejo.event.label.name == 'preview'
         env:
           TOKEN: ${{ forgejo.token }}
         run: >-
@@ -42,7 +41,8 @@ jobs:
     if: >-
       forgejo.event_name == 'pull_request'
       && (forgejo.event.action == 'closed'
-        || (forgejo.event.action == 'unlabeled' && forgejo.event.label.name == 'preview'))
+        || (forgejo.event.label.name == 'preview'
+          && !contains(forgejo.event.pull_request.labels.*.name, 'preview')))
     runs-on: nix
     env:
       FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
