@@ -15,6 +15,10 @@ primary_region = "lhr"
     timeout = "2s"
     grace_period = "5s"
 
+[mounts]
+  source = "previews"
+  destination = "/srv/blog/preview"
+
 [[vm]]
   size = "shared-cpu-1x"
   memory = "256mb"

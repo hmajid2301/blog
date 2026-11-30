@@ -9,6 +9,11 @@ page404 = "/srv/blog/404.html"
 compression-static = true
 health = true
 
+[[advanced.headers]]
+source = "/preview/**"
+[advanced.headers.headers]
+X-Robots-Tag = "noindex, nofollow"
+
 [[advanced.redirects]]
 host = "www.haseebmajid.dev"
 source = "/{**}"
