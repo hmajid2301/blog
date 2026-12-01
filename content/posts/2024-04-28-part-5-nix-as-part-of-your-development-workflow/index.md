@@ -1,7 +1,6 @@
 ---
 title: "Part 5: Nix as Part of Your Development Workflow"
 date: 2024-04-28
-canonicalURL: https://haseebmajid.dev/posts/2024-04-28-part-5-nix-as-part-of-your-development-workflow
 tags:
   - nix
   - dotfiles

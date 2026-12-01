@@ -1,7 +1,6 @@
 ---
 title: "Part 5B: Installing Our Nix Configuration (NixOS Anywhere) as Part of Your Workflow"
 date: 2024-05-02
-canonicalURL: https://haseebmajid.dev/posts/2024-05-02-part-5b-installing-our-nix-configuration-as-part-of-your-workflow
 tags:
   - nix
   - nixos-anywhere

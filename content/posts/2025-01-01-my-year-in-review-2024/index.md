@@ -1,7 +1,6 @@
 ---
 title: My Year in Review 2024
 date: 2025-01-02
-canonicalURL: https://haseebmajid.dev/posts/2025-01-01-my-year-in-review-2024
 tags:
   - review
   - nixos

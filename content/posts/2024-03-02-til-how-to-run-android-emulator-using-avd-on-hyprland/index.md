@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Run Android Emulator Using avd on Hyprland"
 date: 2024-03-02
-canonicalURL: https://haseebmajid.dev/posts/2024-03-02-til-how-to-run-android-emulator-using-avd-on-hyprland
 tags:
   - emulator
   - android

@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Add New Vim Plugins to nixpkgs Repository"
 date: 2024-02-20
-canonicalURL: https://haseebmajid.dev/posts/2024-02-20-til-how-to-add-new-vim-plugins-to-nixpkgs-repository
 tags:
   - vim
   - neovim

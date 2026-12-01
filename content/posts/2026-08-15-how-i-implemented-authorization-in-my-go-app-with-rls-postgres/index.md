@@ -1,7 +1,6 @@
 ---
 title: How I Implemented Authorization in My Go App With RLS (Postgres)
 date: "2026-08-15"
-canonicalURL: https://haseebmajid.dev/posts/2026-08-15-how-i-implemented-authorization-in-my-go-app-with-rls-postgres
 tags:
   - go
   - authorization

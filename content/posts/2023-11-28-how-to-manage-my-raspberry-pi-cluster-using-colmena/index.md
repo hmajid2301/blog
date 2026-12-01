@@ -1,7 +1,6 @@
 ---
 title: How I Manage My Raspberry Pi Cluster Using Colmena
 date: 2023-11-28
-canonicalURL: https://haseebmajid.dev/posts/2023-11-28-how-to-manage-my-raspberry-pi-cluster-using-colmena
 tags:
   - rpi
   - nixos

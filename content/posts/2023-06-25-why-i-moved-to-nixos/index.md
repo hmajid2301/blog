@@ -1,7 +1,6 @@
 ---
 title: "Why I moved to NixOS"
 date: 2023-06-25
-canonicalURL: https://haseebmajid.dev/posts/2023-06-25-why-i-moved-to-nixos/
 tags:
   - nixos
   - nix

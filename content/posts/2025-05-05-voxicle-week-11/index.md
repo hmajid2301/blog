@@ -1,7 +1,6 @@
 ---
 title: Voxicle Week 11
 date: 2025-05-05
-canonicalURL: https://haseebmajid.dev/posts/2025-05-05-voxicle-week-11
 tags:
   - voxicle
   - buildinpublic

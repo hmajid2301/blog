@@ -1,7 +1,6 @@
 ---
 title: TIL - Fix Telescope Ignoring Env Files
 date: 2025-04-28
-canonicalURL: https://haseebmajid.dev/posts/2025-04-28-til-fix-telescope-ignoring-env-files
 tags:
   - neovim
   - ripgrep

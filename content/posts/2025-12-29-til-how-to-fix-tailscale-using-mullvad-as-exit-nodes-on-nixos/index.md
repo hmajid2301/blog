@@ -1,7 +1,6 @@
 ---
 title: TIL - How to Fix Tailscale Using Mullvad as Exit Nodes on NixOS
 date: "2025-12-29"
-canonicalURL: https://haseebmajid.dev/posts/2025-12-29-til-how-to-fix-tailscale-using-mullvad-as-exit-nodes-on-nixos
 tags:
   - tailscale
   - mullvad

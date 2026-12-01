@@ -1,7 +1,6 @@
 ---
 title: Uses
 summary: The hardware and software I use every day, declared like the rest of my setup in Nix.
-canonicalURL: "https://haseebmajid.dev/uses/"
 url: /uses/
 ---
 

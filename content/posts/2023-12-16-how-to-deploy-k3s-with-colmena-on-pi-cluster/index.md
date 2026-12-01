@@ -1,7 +1,6 @@
 ---
 title: How to Deploy K3s With Colmena on Pi Cluster
 date: 2023-12-16
-canonicalURL: https://haseebmajid.dev/posts/2023-12-16-how-to-deploy-k3s-with-colmena-on-pi-cluster
 tags:
   - rpi
   - nixos

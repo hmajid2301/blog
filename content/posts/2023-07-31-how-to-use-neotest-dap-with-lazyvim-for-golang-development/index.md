@@ -1,7 +1,6 @@
 ---
 title: How to Use Neotest Dap With Lazyvim for Golang Development
 date: 2023-07-31
-canonicalURL: https://haseebmajid.dev/posts/2023-07-29-how-to-use-neotest-dap-with-lazyvim-for-golang-development
 tags:
   - nvim
   - lazyvim

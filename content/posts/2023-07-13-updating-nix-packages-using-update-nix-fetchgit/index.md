@@ -1,7 +1,6 @@
 ---
 title: Update Nix Packages Using update-nix-fetchgit
 date: 2023-07-13
-canonicalURL: https://haseebmajid.dev/posts/2023-07-13-updating-nix-packages-using-update-nix-fetchgit
 tags:
   - nixos
   - nix

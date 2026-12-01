@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Disable Linters in Golangci Lint for Test Files"
 date: 2023-10-10
-canonicalURL: https://haseebmajid.dev/posts/2023-10-10-til-how-to-disable-linters-in-golangci-lint-for-test-files
 tags:
   - go
   - golangci-lint

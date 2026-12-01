@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Start Gnome Wayland Session From TTY"
 date: 2023-11-21
-canonicalURL: https://haseebmajid.dev/posts/2023-11-21-til-how-to-start-gnome-wayland-session-from-tty
 tags:
   - gnome
   - tty

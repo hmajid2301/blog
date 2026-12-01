@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Title Your Terminals When Running Tmux"
 date: 2023-11-22
-canonicalURL: https://haseebmajid.dev/posts/2023-11-22-til-how-to-title-your-terminals-when-running-tmux
 tags:
   - tmux
 series:

@@ -1,7 +1,6 @@
 ---
 title: How Can You Export Your Atuin History to Fish History?
 date: 2023-11-05
-canonicalURL: https://haseebmajid.dev/posts/2023-11-05-how-can-you-export-your-atuin-history-to-fish-history
 tags:
   - nixos
   - nix

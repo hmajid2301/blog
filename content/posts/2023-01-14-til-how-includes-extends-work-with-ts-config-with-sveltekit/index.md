@@ -1,6 +1,5 @@
 ---
 title: "TIL: How Includes, Extends work with TS Config (with SvelteKit)"
-canonicalURL: https://haseebmajid.dev/posts/2023-01-14-til-how-includes,-extends-work-with-ts-config-(with-sveltekit)/
 date: 2023-01-14
 tags:
   - sveltekit

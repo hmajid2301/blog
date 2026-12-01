@@ -1,7 +1,6 @@
 ---
 title: "My NixOS Dotfiles Explained"
 date: 2023-09-12
-canonicalURL: https://haseebmajid.dev/posts/2023-09-12-how-i-configure-nixos-as-part-of-my-development-workflow
 tags:
   - nix
   - nixos

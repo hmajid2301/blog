@@ -1,7 +1,6 @@
 ---
 title: Voxicle Week 5
 date: 2025-03-24
-canonicalURL: https://haseebmajid.dev/posts/2025-03-24-voxicle-week-5
 tags:
   - gofeedback
   - voxicle

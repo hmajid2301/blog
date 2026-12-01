@@ -1,7 +1,6 @@
 ---
 title: TIL - How to Get Dropbar and Auto Session to Work
 date: 2025-04-12
-canonicalURL: https://haseebmajid.dev/posts/2025-04-12-til-how-to-get-dropbar-and-auto-session-to-work
 tags:
   - neovim
   - dropbar

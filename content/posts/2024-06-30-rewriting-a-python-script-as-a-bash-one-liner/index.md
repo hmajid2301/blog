@@ -1,7 +1,6 @@
 ---
 title: Rewriting a Python script as a Bash one-liner
 date: 2024-06-30
-canonicalURL: https://haseebmajid.dev/posts/2024-06-30-rewriting-a-python-script-as-a-bash-one-liner
 tags:
   - bash
   - python

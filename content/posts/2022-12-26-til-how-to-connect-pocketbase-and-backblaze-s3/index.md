@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to Connect PocketBase and BackBlaze S3"
-canonicalURL: https://haseebmajid.dev/posts/2022-12-26-til-how-to-connect-pocketbase-and-backblaze-s3/
 date: 2022-12-26
 tags:
   - pocketbase

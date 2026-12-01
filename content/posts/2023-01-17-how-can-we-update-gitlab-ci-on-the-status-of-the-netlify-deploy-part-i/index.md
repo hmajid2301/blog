@@ -1,6 +1,5 @@
 ---
 title: How Can We Update GitLab CI on the Status of the Netlify Deploy Part I
-canonicalURL: https://haseebmajid.dev/posts/2023-01-17-how-can-we-update-gitlab-ci-on-the-status-of-the-netlify-deploy-part-i/
 date: 2023-01-17
 tags:
   - netlify

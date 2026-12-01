@@ -1,7 +1,6 @@
 ---
 title: TIL - How to Enable Video Thumbnails for SMB Share on Nixos and Nautilus
 date: "2025-11-06"
-canonicalURL: https://haseebmajid.dev/posts/2025-11-06-til-how-to-enable-video-thumbnails-for-smb-share-on-nixos
 tags:
   - nixos
   - nautilus

@@ -1,6 +1,5 @@
 ---
 title: How to Autosort our SvelteKit Imports
-canonicalURL: https://haseebmajid.dev/posts/2023-01-10-how-to-autosort-our-sveltekit-imports/
 date: 2023-01-10
 tags:
   - sveltekit

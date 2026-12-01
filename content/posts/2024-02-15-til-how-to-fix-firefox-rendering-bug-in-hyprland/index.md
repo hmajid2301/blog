@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Fix Firefox Rendering Bug in Hyprland"
 date: 2024-02-15
-canonicalURL: https://haseebmajid.dev/posts/2024-02-15-til-how-to-fix-firefox-rendering-bug-in-hyprland
 tags:
   - hyprland
   - firefox

@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Fix Package Binary Collisions on Nix"
 date: 2023-10-02
-canonicalURL: https://haseebmajid.dev/posts/2023-10-02-til-how-to-fix-package-binary-collisions-on-nix
 tags:
   - nix
 series:

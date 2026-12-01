@@ -1,7 +1,6 @@
 ---
 title: How to Wrap NixGL Around Package in Home Manager
 date: 2024-10-15
-canonicalURL: https://haseebmajid.dev/posts/2024-10-15-how-to-wrap-nixgl-around-package-in-home-manager
 tags:
   - nixgl
   - nix

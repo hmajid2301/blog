@@ -1,7 +1,6 @@
 ---
 title: Setting Up Tmux With Nix Home Manager
 date: 2023-07-10
-canonicalURL: https://haseebmajid.dev/posts/2023-07-10-setting-up-tmux-with-nix-home-manager
 tags:
   - nixos
   - nix

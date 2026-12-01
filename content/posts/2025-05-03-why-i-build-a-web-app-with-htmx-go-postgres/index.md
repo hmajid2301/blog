@@ -1,7 +1,6 @@
 ---
 title: Why I Built a Web App With HTMX, Go & Postgres
 date: 2025-05-05
-canonicalURL: https://haseebmajid.dev/posts/2025-05-03-why-i-build-a-web-app-with-htmx-go-postgres
 tags:
   - voxicle
   - htmx

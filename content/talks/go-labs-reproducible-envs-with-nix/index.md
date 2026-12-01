@@ -1,6 +1,5 @@
 ---
 title: "Using Nix to create reproducible Go development environments"
-canonicalURL: https://haseebmajid.dev/talks/go-labs-reproducible-envs-with-nix/
 date: 2024-11-13
 conference: "GoLab"
 ShowToc: false

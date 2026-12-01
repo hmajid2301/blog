@@ -1,7 +1,6 @@
 ---
 title: Speaking Tips I Have Learnt From Conferences
 date: 2024-12-15
-canonicalURL: https://haseebmajid.dev/posts/2024-12-15-speaking-tips-i-ve-learnt
 tags:
   - conference
   - speaking

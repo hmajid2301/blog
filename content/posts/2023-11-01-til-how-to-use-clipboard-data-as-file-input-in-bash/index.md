@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Use Clipboard Data as File Input in Bash"
 date: 2023-11-01
-canonicalURL: https://haseebmajid.dev/posts/2023-11-01-til-how-to-use-clipboard-data-as-file-input-in-bash
 tags:
   - bash
 series:

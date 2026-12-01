@@ -1,6 +1,5 @@
 ---
 title: Using Dotbot with plugins
-canonicalURL: https://haseebmajid.dev/posts/{{slug}}
 date: 2022-11-08
 tags:
   - dotbot

@@ -1,7 +1,6 @@
 ---
 title: How To Create A Custom NixOS ISO
 date: 2024-02-04
-canonicalURL: https://haseebmajid.dev/posts/2024-02-04-how-to-create-a-custom-nixos-iso
 tags:
   - nixos
   - iso

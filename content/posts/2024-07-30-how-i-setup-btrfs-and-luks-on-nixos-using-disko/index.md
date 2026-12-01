@@ -1,7 +1,6 @@
 ---
 title: How I Set up BTRFS and LUKS on NixOS Using Disko
 date: 2024-07-30
-canonicalURL: https://haseebmajid.dev/posts/2024-07-30-how-i-setup-btrfs-and-luks-on-nixos-using-disko
 tags:
   - disko
   - btrfs

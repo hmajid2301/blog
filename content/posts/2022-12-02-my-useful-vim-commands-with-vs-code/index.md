@@ -1,6 +1,5 @@
 ---
 title: My Useful Vim Commands (with VS Code)
-canonicalURL: https://haseebmajid.dev/posts/2022-12-02-my-useful-vim-commands-(with-vs-code)/
 date: 2022-12-02
 tags:
   - vim

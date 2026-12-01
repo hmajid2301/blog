@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Add Vim Navigation FZF"
 date: 2023-05-30
-canonicalURL: https://haseebmajid.dev/posts/2023-05-30-til-how-to-vim-navigation-to-fzf/
 tags:
   - fish
 series:

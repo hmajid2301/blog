@@ -1,6 +1,5 @@
 ---
 title: "From Python to Go: Concurrency Without the Surprises"
-canonicalURL: https://haseebmajid.dev/talks/python-to-go-concurrency/
 date: 2026-11-02
 ShowToc: false
 ShowReadingTime: false

@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Debug a Test in Golang With Build Tags in Neovim"
 date: 2023-11-16
-canonicalURL: https://haseebmajid.dev/posts/2023-11-16-til-how-to-debug-a-test-in-golang-with-build-tags-in-neovim
 tags:
   - go
   - neovim

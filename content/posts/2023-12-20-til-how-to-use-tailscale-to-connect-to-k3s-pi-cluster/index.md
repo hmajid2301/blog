@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Use Tailscale to Connect to K3S PI Cluster"
 date: 2023-12-20
-canonicalURL: https://haseebmajid.dev/posts/2023-12-20-til-how-to-use-tailscale-to-connect-to-k3s-pi-cluster
 tags:
   - rpi
   - nixos

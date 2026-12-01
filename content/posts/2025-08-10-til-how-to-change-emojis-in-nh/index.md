@@ -1,7 +1,6 @@
 ---
 title: TIL - How to Change Emojis in nh
 date: "2025-08-10"
-canonicalURL: https://haseebmajid.dev/posts/2025-08-10-til-how-to-change-emojis-in-nh
 tags:
   - nh
   - nix

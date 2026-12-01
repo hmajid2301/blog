@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to Run Parallel Jobs on Gitlab CI (Different Stages)"
-canonicalURL: https://haseebmajid.dev/posts/2023-03-03-til-how-to-run-concurrent-jobs-on-gitlab-ci/
 date: 2023-03-03
 tags:
   - gitlab

@@ -1,7 +1,6 @@
 ---
 title: How to Add reveal-hugo to a Hugo Site
 date: 2024-05-26
-canonicalURL: https://haseebmajid.dev/posts/2024-05-26-how-to-add-hugo-revealjs-to-a-hugo-site
 tags:
   - hugo
   - revealjs

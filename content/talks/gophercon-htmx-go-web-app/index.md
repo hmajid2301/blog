@@ -1,6 +1,5 @@
 ---
 title: "What I learnt building a web app with Go and HTMX"
-canonicalURL: https://haseebmajid.dev/talks/gophercon-htmx-go-web-app/
 date: 2026-08-12
 conference: "GopherCon UK"
 ShowToc: false

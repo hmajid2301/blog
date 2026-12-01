@@ -1,6 +1,5 @@
 ---
 title: My Workflow To Create a New Post Using Hugo, NetlifyCMS, Netlify and Gitlab Together
-canonicalURL: https://haseebmajid.dev/posts/2022-12-03-my-workflow-to-create-a-new-post-using-hugo,-netlifycms,-netlify-and-gitlab-together/
 date: 2022-12-03
 tags:
   - hugo
@@ -233,7 +232,6 @@ Finally, the fields section is what will be used to fill the frontmatter of our 
 ```md
 ---
 title: "TIL: How you can add goatcounter to your Hugo blog"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-20-til-how-you-can-add-goatcounter-to-your-hugo-blog/
 date: 2022-11-20
 tags:
   - hugo

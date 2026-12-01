@@ -1,6 +1,5 @@
 ---
 title: "TIL: You Can Schedule Posts on Your Hugo Blog using Netlify and Gitlab CI"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-23-til-you-can-schedule-posts-on-your-hugo-blog-using-netlify-and-gitlab-ci/
 date: 2022-11-23
 tags:
   - netlify
@@ -24,7 +23,6 @@ I use the `date` field to determine when to make this post visible on my blog, s
 ```md
 ---
 title: "TIL: You Can Schedule Posts on Your Hugo Blog using Netlify and Gitlab CI"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-23-til-you-can-schedule-posts-on-your-hugo-blog-using-netlify-and-gitlab-ci/
 date: 2022-11-23
 ---
 ```

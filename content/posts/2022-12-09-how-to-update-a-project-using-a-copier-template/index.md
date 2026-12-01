@@ -1,6 +1,5 @@
 ---
 title: How to Update a Project using a Copier Template
-canonicalURL: https://haseebmajid.dev/posts/2022-12-09-how-to-update-a-project-using-a-copier-template/
 date: 2022-12-08
 tags:
   - copier

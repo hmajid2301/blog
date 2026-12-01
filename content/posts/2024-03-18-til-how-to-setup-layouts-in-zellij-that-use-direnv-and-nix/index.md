@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Set up Layouts in Zellij That Use Direnv and Nix"
 date: 2024-03-18
-canonicalURL: https://haseebmajid.dev/posts/2024-03-18-til-how-to-setup-layouts-in-zellij-that-use-direnv-and-nix
 tags:
   - zellij
   - direnv

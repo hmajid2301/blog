@@ -1,7 +1,6 @@
 ---
 title: Why I Migrated From Authentik to PocketID
 date: "2026-08-25"
-canonicalURL: https://haseebmajid.dev/posts/2026-08-25-why-i-migrated-from-authentik-to-pocketid
 tags:
   - homelab
   - traefik

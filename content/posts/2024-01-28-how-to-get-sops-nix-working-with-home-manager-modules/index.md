@@ -1,7 +1,6 @@
 ---
 title: How to Get sops-nix Working with home-manager Modules
 date: 2024-01-28
-canonicalURL: https://haseebmajid.dev/posts/2024-01-28-how-to-get-sops-nix-working-with-home-manager-modules
 tags:
   - sops
   - home-manager

@@ -1,7 +1,6 @@
 ---
 title: How to Move Files Between Two Git Repositories and Keep its History
 date: 2024-02-11
-canonicalURL: https://haseebmajid.dev/posts/2024-02-11-how-to-move-files-between-two-git-repositories-and-keep-its-history
 tags:
   - git
 series:

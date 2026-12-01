@@ -1,7 +1,6 @@
 ---
 title: How to Load Secret Environment Variables in Fish Shell
 date: 2024-02-28
-canonicalURL: https://haseebmajid.dev/posts/2024-02-28-how-to-load-secret-environment-variables-in-fish-shell
 tags:
   - fish
   - env

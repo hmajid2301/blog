@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Declaratively Setup Mullvad VPN with NixOS"
 date: 2023-06-20
-canonicalURL: https://haseebmajid.dev/posts/2023-06-20-til-how-to-declaratively-setup-mullvad-with-nixos/
 tags:
   - nix
   - nixos

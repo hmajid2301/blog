@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Cancel Stale Pipelines in GitLab CI"
 date: 2024-09-15
-canonicalURL: https://haseebmajid.dev/posts/2024-09-15-til-how-to-cancel-stale-pipelines-in-gitlab-ci
 tags:
   - gitlab-ci
   - gitlab

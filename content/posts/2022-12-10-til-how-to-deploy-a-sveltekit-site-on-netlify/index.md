@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to Deploy a SvelteKit site on Netlify"
-canonicalURL: https://haseebmajid.dev/posts/2022-12-10-til-how-to-deploy-a-sveltekit-site-on-netlify/
 date: 2022-12-10
 tags:
   - netlify

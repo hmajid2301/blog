@@ -1,6 +1,5 @@
 ---
 title: "TIL: How To Add Custom Syntax Highlighting Rules in VS Code"
-canonicalURL: https://haseebmajid.dev/posts/2022-12-27-til-how-to-add-custom-syntax-highlighting-rules-in-vs-code/
 date: 2022-12-27
 tags:
   - vscode

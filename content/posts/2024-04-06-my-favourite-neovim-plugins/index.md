@@ -1,7 +1,6 @@
 ---
 title: My Favourite Neovim Plugins
 date: 2024-04-06
-canonicalURL: https://haseebmajid.dev/posts/2024-04-06-my-favourite-neovim-plugins
 tags:
   - neovim
   - nvim

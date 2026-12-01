@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to Add Hugo Shortcode Snippets in VSCode"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-26-til-how-to-add-hugo-shortcode-snippets-in-vscode/
 date: 2022-11-26
 tags:
   - hugo

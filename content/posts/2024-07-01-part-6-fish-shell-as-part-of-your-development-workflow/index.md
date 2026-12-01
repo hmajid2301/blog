@@ -1,7 +1,6 @@
 ---
 title: "Part 6: Fish Shell as Part of Your Development Workflow"
 date: 2024-07-01
-canonicalURL: https://haseebmajid.dev/posts/2024-07-01-part-6-fish-shell-as-part-of-your-development-workflow/
 tags:
   - fish
   - shell

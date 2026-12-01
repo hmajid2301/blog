@@ -1,7 +1,6 @@
  ---
 title: "TIL: How to Get Sway Notification Center to Play Nice With Waybar"
 date: 2024-03-15
-canonicalURL: https://haseebmajid.dev/posts/2024-03-15-til-how-to-get-swaync-to-play-nice-with-waybar
 tags:
   - swaync
   - waybar

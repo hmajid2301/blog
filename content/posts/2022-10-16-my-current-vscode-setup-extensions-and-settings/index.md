@@ -1,6 +1,5 @@
 ---
 title: My current VSCode Setup (Extensions and Settings)
-canonicalURL: https://haseebmajid.dev/posts/2022-10-16-my-current-vscode-setup-extensions-and-settings/
 date: 2022-10-16
 tags:
   - vscode

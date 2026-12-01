@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Set the Path Variable When Using Ubuntu With Nix (Home Manager)"
 date: 2023-11-25
-canonicalURL: https://haseebmajid.dev/posts/2023-11-25-til-how-to-set-the-path-variable-when-using-ubuntu-with-nix-home-manager
 tags:
   - nix
   - home-manager

@@ -1,7 +1,6 @@
 ---
 title: "How I Fixed Hibernate on My NixOS Machine"
 date: 2024-05-27
-canonicalURL: https://haseebmajid.dev/posts/2024-05-27-how-i-fixed-hibernation-on-my-nixos-machine
 tags:
   - hibernate
   - drivers

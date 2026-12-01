@@ -1,6 +1,5 @@
 ---
 title: "What I learnt building a web app with Go and HTMX"
-canonicalURL: https://haseebmajid.dev/talks/go-labs-htmx-go-web-app/
 date: 2025-10-06
 conference: "GoLab"
 ShowToc: false

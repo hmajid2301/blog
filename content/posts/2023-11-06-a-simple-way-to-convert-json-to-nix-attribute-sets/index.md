@@ -1,7 +1,6 @@
 ---
 title: A Simple Way to Convert JSON to Nix Attribute Sets
 date: 2023-11-06
-canonicalURL: https://haseebmajid.dev/posts/2023-11-06-a-simple-way-to-convert-json-to-nix-attribute-sets
 tags:
   - nix
 ---

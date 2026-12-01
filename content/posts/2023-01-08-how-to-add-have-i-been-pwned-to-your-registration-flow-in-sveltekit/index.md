@@ -1,6 +1,5 @@
 ---
 title: How to add Have I Been Pwned to Your Registration Flow in SvelteKit
-canonicalURL: https://haseebmajid.dev/posts/2023-01-08-how-to-add-have-i-been-pwned-to-your-registration-flow-in-sveltekit/
 date: 2023-01-08
 tags:
   - sveltekit

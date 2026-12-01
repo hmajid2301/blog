@@ -1,7 +1,6 @@
 ---
 title: How to Create New Posts on Hugo Using Archetypes
 date: 2023-03-20
-canonicalURL: https://haseebmajid.dev/posts/2023-03-20--how-to-create-new-posts-on-hugo-using-archetypes-
 tags:
   - hugo
   - automation
@@ -40,7 +39,6 @@ Our `index.md` file will look something like this:
 ---
 title: {{ slicestr (replace .Name "-" " ") 11 | title }}
 date: {{ dateFormat "2006-01-02" .Date }}
-canonicalURL: https://haseebmajid.dev/posts/{{.Name}}
 tags: []
 ---
 ```
@@ -105,7 +103,6 @@ With a new `index.md`, which looks like:
 ---
 title: How to Create New Posts on Hugo Using Archetypes
 date: 2023-03-18
-canonicalURL: https://haseebmajid.dev/posts/2023-03-18--how-to-create-new-posts-on-hugo-using-archetypes-
 tags: []
 ---
 ```

@@ -1,7 +1,6 @@
 ---
 title: How to Set up Cloudflare Tunnels With Traefik (In NixOS)
 date: 2024-09-30
-canonicalURL: https://haseebmajid.dev/posts/2024-09-30-how-to-setup-cloudflare-tunnels-to-point-to-service-behind-traefik
 tags:
   - nixos
   - traefik

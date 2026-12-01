@@ -1,6 +1,5 @@
 ---
 title: What is a TIL Post?
-canonicalURL: https://haseebmajid.dev/posts/2022-11-11-what-is-a-til-post/
 date: 2022-11-11
 tags: []
 series:

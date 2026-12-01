@@ -1,7 +1,6 @@
 ---
 title: How to Fix Shell Completions When Using Nix Direnv and Fish Shell
 date: 2025-07-02
-canonicalURL: https://haseebmajid.dev/posts/2025-07-02-how-to-fix-shell-completions-when-using-nix-direnv
 tags:
   - nix
   - fish

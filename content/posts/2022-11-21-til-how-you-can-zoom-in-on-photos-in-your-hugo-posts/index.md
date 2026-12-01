@@ -1,6 +1,5 @@
 ---
 title: "TIL: How You Can Zoom in on Photos in your Hugo Posts"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-21-til-how-you-can-zoom-in-on-photos-in-your-hugo-posts/
 date: 2022-11-21
 tags:
   - hugo

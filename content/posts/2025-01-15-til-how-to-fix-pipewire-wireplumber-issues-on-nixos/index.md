@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Fix PipeWire/WirePlumber Issues on NixOS"
 date: 2025-01-15
-canonicalURL: https://haseebmajid.dev/posts/2025-01-15-til-how-to-fix-pipewire-wireplumber-issues-on-nixos
 tags:
   - nixos
   - audio

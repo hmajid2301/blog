@@ -1,7 +1,6 @@
 ---
 title: How I Setup My Raspberry Pi Cluster With Nixos
 date: 2023-11-18
-canonicalURL: https://haseebmajid.dev/posts/2023-11-18-how-i-setup-my-raspberry-pi-cluster-with-nixos
 tags:
   - rpi
   - nixos

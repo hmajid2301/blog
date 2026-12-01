@@ -1,6 +1,5 @@
 ---
 title: "GitLab Runners: Docker-in-Docker Explained"
-canonicalURL: https://haseebmajid.dev/talks/gitlab-runners-and-dind/
 date: 2023-11-15
 ShowToc: false
 ShowReadingTime: false

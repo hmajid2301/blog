@@ -1,7 +1,6 @@
 ---
 title: How I Setup Tailwindcss LSP With Neovim & Nix (With DaisyUI)
 date: 2025-05-06
-canonicalURL: https://haseebmajid.dev/posts/2025-05-06-how-i-setup-tailwindcss-lsp-with-neovim-nix-with-daisyui-
 tags:
   - tailwindcss
   - lsp

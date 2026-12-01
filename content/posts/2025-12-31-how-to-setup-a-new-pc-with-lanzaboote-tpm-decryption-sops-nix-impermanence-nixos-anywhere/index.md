@@ -1,7 +1,6 @@
 ---
 title: How to Setup a New PC With Lanzaboote, TPM Decryption, sops-nix, Impermanence and nixos-anywhere
 date: 2025-12-31
-canonicalURL: https://haseebmajid.dev/posts/2025-12-31-how-to-setup-a-new-pc-with-lanzaboote-tpm-decryption-sops-nix-impermanence-nixos-anywhere
 tags:
   - nixos
   - lanzaboote

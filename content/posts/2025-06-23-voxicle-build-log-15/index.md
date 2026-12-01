@@ -1,7 +1,6 @@
 ---
 title: Voxicle Build Log 15
 date: 2025-06-23
-canonicalURL: https://haseebmajid.dev/posts/2025-06-23-voxicle-build-log-15
 tags:
   - voxicle
   - buildinpublic

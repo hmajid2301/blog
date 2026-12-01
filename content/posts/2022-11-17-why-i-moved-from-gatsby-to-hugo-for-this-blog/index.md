@@ -1,6 +1,5 @@
 ---
 title: Why I moved from Gatsby to Hugo for this blog?
-canonicalURL: https://haseebmajid.dev/posts/2022-11-17-why-i-moved-from-gatsby-to-hugo-for-this-blog?/
 date: 2022-11-17
 tags:
   - hugo

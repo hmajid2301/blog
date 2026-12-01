@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Set Network Manager Priority to Use Wired Connection Over WIFI"
 date: 2023-11-10
-canonicalURL: https://haseebmajid.dev/posts/2023-11-10-how-to-set-network-manager-priority-to-use-wired-connection-over-wifi
 tags:
   - network-manager
   - linux

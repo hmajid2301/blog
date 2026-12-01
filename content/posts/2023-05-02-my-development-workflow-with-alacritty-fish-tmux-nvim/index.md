@@ -1,7 +1,6 @@
 ---
 title: My Development Workflow With Alacritty Fish Tmux Nvim
 date: 2023-05-02
-canonicalURL: https://haseebmajid.dev/posts/2023-05-02-my-development-workflow-with-alacritty-fish-tmux-nvim/
 tags:
   - dotfiles
   - nvim

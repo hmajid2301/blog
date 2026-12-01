@@ -1,7 +1,6 @@
 ---
 title: "Part 7: Zellij as Part of Your Development Workflow"
 date: 2024-12-18
-canonicalURL: https://haseebmajid.dev/posts/2024-12-18-part-7-zellij-as-part-of-your-development-workflow
 tags:
   - zellij
   - multiplexer

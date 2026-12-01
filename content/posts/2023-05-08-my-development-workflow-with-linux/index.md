@@ -1,7 +1,6 @@
 ---
 title: My Development Workflow With Linux
 date: 2023-05-08
-canonicalURL: https://haseebmajid.dev/posts/2023-05-08-my-development-workflow-with-linux
 tags:
   - linux
   - gnome

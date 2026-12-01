@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Colour Dap Breakpointed Line in Neovim"
 date: 2023-10-07
-canonicalURL: https://haseebmajid.dev/posts/2023-10-07-til-how-to-colour-dap-breakpointed-line-in-neovim
 tags:
   - neovim
   - dap

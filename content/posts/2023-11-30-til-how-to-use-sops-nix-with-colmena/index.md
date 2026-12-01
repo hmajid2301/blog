@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Use Sops Nix With Colmena"
 date: 2023-11-30
-canonicalURL: https://haseebmajid.dev/posts/2023-11-30-til-how-to-use-sops-nix-with-colmena
 tags:
   - rpi
   - nixos

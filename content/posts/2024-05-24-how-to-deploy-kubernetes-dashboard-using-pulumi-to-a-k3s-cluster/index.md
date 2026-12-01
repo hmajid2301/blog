@@ -1,7 +1,6 @@
 ---
 title: How to Deploy Kubernetes Dashboard Using Pulumi to a K3s Cluster
 date: 2024-05-24
-canonicalURL: https://haseebmajid.dev/posts/2024-05-24-how-to-deploy-kubernetes-dashboard-using-pulumi-to-a-k3s-cluster
 tags:
   - k3s
   - pulumi

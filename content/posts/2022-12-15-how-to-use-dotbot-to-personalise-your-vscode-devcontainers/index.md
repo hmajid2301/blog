@@ -1,6 +1,5 @@
 ---
 title: How to use DotBot to personalise your VSCode Devcontainers
-canonicalURL: https://haseebmajid.dev/posts/2022-12-15-how-to-use-dotbot-to-personalise-your-vscode-devcontainers/
 date: 2022-12-15
 tags:
   - dotbot

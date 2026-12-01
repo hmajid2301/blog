@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to Autofocus on Inputs in Svelte"
-canonicalURL: https://haseebmajid.dev/posts/2023-01-19-til-how-to-autofocus-on-inputs-in-svelte/
 date: 2023-01-19
 tags:
   - svelte

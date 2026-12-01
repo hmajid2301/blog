@@ -1,7 +1,6 @@
 ---
 title: Part 4b Foot Terminal as Part of Your Development Workflow
 date: 2024-04-25
-canonicalURL: https://haseebmajid.dev/posts/2024-04-25-part-4b-foot-terminal-as-part-of-your-development-workflow
 tags:
   - foot
   - terminal

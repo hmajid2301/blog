@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Get Shell Completions in Nix Shell With Direnv"
 date: 2024-09-12
-canonicalURL: https://haseebmajid.dev/posts/2024-09-12-til-how-to-get-shell-completions-in-nix-shell-with-direnv
 tags:
   - nix
   - direnv

@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Use Default Values in docker-compose.yml"
 date: 2023-12-30
-canonicalURL: https://haseebmajid.dev/posts/2023-12-30-til-how-to-use-default-values-in-docker-compose-yml
 tags:
   - docker-compose
   - bash

@@ -1,7 +1,6 @@
 ---
 title: My Year in Review 2025
 date: "2026-01-01"
-canonicalURL: https://haseebmajid.dev/posts/2026-01-01-my-year-in-review-2025
 tags:
   - review
 series:

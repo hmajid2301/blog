@@ -1,7 +1,6 @@
 ---
 title: How to Use Tailscale GitLab CI to Deploy to Our Nix Home lab
 date: 2025-07-10
-canonicalURL: https://haseebmajid.dev/posts/2025-07-10-how-to-use-tailscale-gitlab-ci-to-deploy-to-our-nix-homelab
 tags:
   - nix
   - homelab

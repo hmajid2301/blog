@@ -1,6 +1,5 @@
 ---
 title: How to Add Page Views to your Hugo Blog Posts Using Goatcounter
-canonicalURL: https://haseebmajid.dev/posts/2022-11-25-how-to-add-page-views-to-your-hugo-blog-posts-using-goatcounter/
 date: 2022-11-25
 tags:
   - goatcounter

@@ -1,7 +1,6 @@
 ---
 title: "TIL: Clean Up Tmux Service When Removed by Home Manager"
 date: 2024-03-10
-canonicalURL: https://haseebmajid.dev/posts/2024-03-10-til-clean-up-tmux-service-when-removed-by-home-manager
 tags:
   - nix
   - home-manager

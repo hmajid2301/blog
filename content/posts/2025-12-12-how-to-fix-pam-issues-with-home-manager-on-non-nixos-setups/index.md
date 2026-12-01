@@ -2,7 +2,6 @@
 title: How to Fix PAM Issues With Home Manager on Non-NixOS Setups
 date: "2025-12-12"
 summary: "How I investigated and fixed PAM authentication failures with a Nix-installed lock screen and Home Manager on Ubuntu."
-canonicalURL: https://haseebmajid.dev/posts/2025-12-12-how-to-fix-pam-issues-with-home-manager-on-non-nixos-setups
 tags:
   - pam
   - home-manager

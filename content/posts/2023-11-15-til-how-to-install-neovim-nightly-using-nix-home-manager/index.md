@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Install Neovim Nightly Using Nix Home Manager (and NixVim)"
 date: 2023-11-15
-canonicalURL: https://haseebmajid.dev/posts/2023-11-15-til-how-to-install-neovim-nightly-using-nix-home-manager
 tags:
   - nix
   - neovim

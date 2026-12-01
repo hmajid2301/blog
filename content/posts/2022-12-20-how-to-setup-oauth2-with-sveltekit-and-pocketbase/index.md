@@ -1,6 +1,5 @@
 ---
 title: How to Setup OAuth2 with SvelteKit and Pocketbase
-canonicalURL: https://haseebmajid.dev/posts/2022-12-20-how-to-setup-oauth2-with-sveltekit-and-pocketbase/
 date: 2022-12-20
 tags:
   - svelte

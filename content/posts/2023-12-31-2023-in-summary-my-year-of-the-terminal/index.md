@@ -1,7 +1,6 @@
 ---
 title: 2023 In Summary, My Year of The Terminal
 date: 2023-12-31
-canonicalURL: https://haseebmajid.dev/posts/2023-12-31-2023-in-summary-my-year-of-the-terminal
 tags:
   - review
   - neovim

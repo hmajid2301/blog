@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Colour Neovim Line Numbers"
 date: 2023-08-24
-canonicalURL: https://haseebmajid.dev/posts/2023-08-24-til-how-to-colour-neovim-line-numbers
 tags:
   - neovim
 series:

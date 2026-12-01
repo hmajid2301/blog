@@ -1,6 +1,5 @@
 ---
 title: "TIL: How you can add goatcounter to your Hugo blog"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-20-til-how-you-can-add-goatcounter-to-your-hugo-blog/
 date: 2022-11-20
 tags:
   - hugo

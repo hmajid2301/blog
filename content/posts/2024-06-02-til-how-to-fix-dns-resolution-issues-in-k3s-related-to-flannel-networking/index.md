@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Fix DNS Resolution Issues in K3s Related to Flannel Networking"
 date: 2024-06-02
-canonicalURL: https://haseebmajid.dev/posts/2024-06-02-til-how-to-fix-dns-resolution-issues-in-k3s-related-to-flannel-networking
 tags:
   - k3s
   - flannel

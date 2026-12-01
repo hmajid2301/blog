@@ -1,7 +1,6 @@
 ---
 title: Go Feedback My New Side Project
 date: 2025-03-03
-canonicalURL: https://haseebmajid.dev/posts/2025-03-03-go-feedback-my-new-side-project
 tags:
   - gofeedback
   - buildinpublic

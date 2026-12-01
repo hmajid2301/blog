@@ -1,7 +1,6 @@
 ---
 title: "How to Use Env Variables With Viper Config Library in Go"
 date: 2024-05-19
-canonicalURL: https://haseebmajid.dev/posts/2024-05-19-how-to-use-env-variables-with-viper-config-library-in-go
 tags:
   - viper
   - config

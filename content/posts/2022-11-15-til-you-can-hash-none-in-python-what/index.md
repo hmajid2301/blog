@@ -1,6 +1,5 @@
 ---
 title: "TIL: You can Hash `None` in Python? What?"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-15-til-you-can-hash-none-in-python-what/
 date: 2022-11-15
 tags:
   - python

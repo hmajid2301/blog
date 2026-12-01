@@ -1,7 +1,6 @@
 ---
 title: "TIL: Show to Use the Media Keys on a ZSA Keyboard With Hyprland"
 date: 2024-01-01
-canonicalURL: https://haseebmajid.dev/posts/2024-01-01-til-how-to-use-the-media-keys-on-a-zsa-keyboard-with-hyprland
 tags:
   - hyprland
   - zsa

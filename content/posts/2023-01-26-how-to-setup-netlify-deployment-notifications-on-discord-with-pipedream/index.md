@@ -1,6 +1,5 @@
 ---
 title: How to Setup Netlify Deployment Notifications on Discord with Pipedream
-canonicalURL: https://haseebmajid.dev/posts/2023-01-26-how-to-setup-netlify-deployment-notifications-on-discord-with-pipedream/
 date: 2023-01-26
 tags:
   - netlify

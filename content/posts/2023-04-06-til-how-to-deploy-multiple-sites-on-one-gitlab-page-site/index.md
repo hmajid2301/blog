@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Deploy 'Multiple' Sites on One GitLab Page Site"
 date: 2023-04-06
-canonicalURL: https://haseebmajid.dev/posts/2023-04-06-til-how-to-deploy-multiple-sites-on-one-gitlab-page-site
 series:
   - TIL
 tags:

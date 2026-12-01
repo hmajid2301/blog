@@ -1,7 +1,6 @@
 ---
 title: How to Install Hyprland on Ubuntu (22.04)
 date: 2023-11-24
-canonicalURL: https://haseebmajid.dev/posts/2023-11-24-how-to-install-hyprland-on-ubuntu-22-04
 tags:
   - hyprland
   - ubuntu

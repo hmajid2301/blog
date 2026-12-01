@@ -1,7 +1,6 @@
 ---
 title: My Dotfiles II
 date: 2023-05-04
-canonicalURL: https://haseebmajid.dev/posts/2023-05-04-my-dotfiles-ii
 tags:
   - dotfiles
 series:

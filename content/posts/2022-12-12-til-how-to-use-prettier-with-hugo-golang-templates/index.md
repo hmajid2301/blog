@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to Use Prettier with Hugo/Golang Templates"
-canonicalURL: https://haseebmajid.dev/posts/2022-12-12-til-how-to-use-prettier-with-hugo/golang-templates/
 date: 2022-12-12
 tags:
   - hugo

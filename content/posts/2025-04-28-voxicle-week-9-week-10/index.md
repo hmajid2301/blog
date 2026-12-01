@@ -1,7 +1,6 @@
 ---
 title: Voxicle Week 9 & Week 10
 date: 2025-04-28
-canonicalURL: https://haseebmajid.dev/posts/2025-04-28-voxicle-week-9-week-10
 tags:
   - voxicle
   - buildinpublic

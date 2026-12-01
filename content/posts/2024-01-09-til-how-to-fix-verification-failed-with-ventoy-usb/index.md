@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Fix `Verification Failed` With Ventoy USB"
 date: 2024-01-09
-canonicalURL: https://haseebmajid.dev/posts/2024-01-04-til-how-to-fix-verification-failed-with-ventoy-usb
 tags:
   - ventoy
   - secure-boot

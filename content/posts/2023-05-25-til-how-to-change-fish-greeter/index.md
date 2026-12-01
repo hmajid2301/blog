@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to change the fish greeter"
 date: 2023-05-25
-canonicalURL: https://haseebmajid.dev/posts/2023-05-25-til-how-to-change-fish-greeter
 tags:
   - fish
   - nixos

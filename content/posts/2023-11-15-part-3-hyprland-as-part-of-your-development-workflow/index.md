@@ -1,7 +1,6 @@
 ---
 title: "Part 3: Hyprland as Part of Your Development Workflow"
 date: 2023-11-15
-canonicalURL: https://haseebmajid.dev/posts/2023-11-15-part-3-hyprland-as-part-of-your-development-workflow
 tags:
   - hyprland
   - nix

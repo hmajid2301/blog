@@ -1,7 +1,6 @@
 ---
 title: "Part 8: Neovim as Part of Your Development Workflow"
 date: 2025-05-15
-canonicalURL: https://haseebmajid.dev/posts/2025-05-15-part-8-neovim-as-part-of-your-development-workflow
 tags:
   - neovim
   - nvim

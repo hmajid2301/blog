@@ -1,6 +1,5 @@
 ---
 title: 'TIL: How to Fix "Overflowing" Highlights in Hugo Code Blocks'
-canonicalURL: https://haseebmajid.dev/posts/2022-11-27-til-how-to-fix-overflowing-highlights-in-hugo-code-blocks/
 date: 2022-11-27
 tags:
   - hugo

@@ -1,7 +1,6 @@
 ---
 title: How to Configure Kitty on Nix to Show Emojis
 date: 2024-08-06
-canonicalURL: https://haseebmajid.dev/posts/2024-08-06-how-to-configure-kitty-on-nix-to-show-emojis
 tags:
   - kitty
   - nix

@@ -1,7 +1,6 @@
 ---
 title: TIL - How to Git Push to Multiple Repositories
 date: "2026-03-09"
-canonicalURL: https://haseebmajid.dev/posts/2026-03-09-til-how-to-git-push-to-multiple-repositories
 tags:
   - git
 series:

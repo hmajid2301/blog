@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Get VSCode ESLint to Sort Imports"
 date: 2023-04-09
-canonicalURL: https://haseebmajid.dev/posts/2023-04-09--til-how-to-get-vscode-eslint-to-sort-imports-
 series:
   - TIL
 tags:

@@ -1,6 +1,5 @@
 ---
 title: How to use copier to create project templates
-canonicalURL: https://haseebmajid.dev/posts/2022-12-01-how-to-use-copier-to-create-project-templates/
 date: 2022-12-01
 tags:
   - python

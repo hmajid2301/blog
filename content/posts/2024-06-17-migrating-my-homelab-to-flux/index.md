@@ -1,7 +1,6 @@
 ---
 title: Migrating My Homelab to Flux
 date: 2024-06-17
-canonicalURL: https://haseebmajid.dev/posts/2024-06-17-migrating-my-homelab-to-flux
 tags:
   - homelab
   - flux

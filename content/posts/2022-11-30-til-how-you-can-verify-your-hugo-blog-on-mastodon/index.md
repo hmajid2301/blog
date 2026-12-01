@@ -1,6 +1,5 @@
 ---
 title: "TIL: How you can Verify Your Hugo Blog on Mastodon"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-30-til-how-you-can-verify-your-hugo-blog-on-mastodon/
 date: 2022-11-30
 tags:
   - blog

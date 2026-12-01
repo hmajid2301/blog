@@ -1,7 +1,6 @@
 ---
 title: Setup TLS Certificate With Traefik & Tailscale on NixOS
 date: 2024-08-19
-canonicalURL: https://haseebmajid.dev/posts/2024-08-19-setup-tls-certificate-with-traefik-tailscale-on-nixos
 tags:
   - traefik
   - homelab

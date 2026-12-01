@@ -1,6 +1,5 @@
 ---
 title: "The Fast and the Floatiest: SIMD in Go 1.27"
-canonicalURL: https://haseebmajid.dev/talks/go-simd/
 date: 2026-11-17
 ShowToc: false
 ShowReadingTime: false

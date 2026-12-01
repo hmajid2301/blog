@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Fix Did No Resolve Alias Errors in Podman"
 date: 2024-06-15
-canonicalURL: https://haseebmajid.dev/posts/2024-06-15-til-how-to-fix-did-no-resolve-alias-errors-in-podman
 tags:
   - podman
   - linux

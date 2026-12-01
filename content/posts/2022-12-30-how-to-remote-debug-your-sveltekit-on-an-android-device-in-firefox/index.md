@@ -1,6 +1,5 @@
 ---
 title: How to Remote Debug your SvelteKit on an Android Device in Firefox
-canonicalURL: https://haseebmajid.dev/posts/2022-12-30-how-to-remote-debug-your-sveltekit-on-an-android-device-in-firefox/
 date: 2022-12-30
 tags:
   - sveltekit

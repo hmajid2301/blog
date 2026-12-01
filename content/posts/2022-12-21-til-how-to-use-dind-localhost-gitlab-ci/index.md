@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to Use DinD, localhost & Gitlab CI"
-canonicalURL: https://haseebmajid.dev/posts/2022-12-21-til-how-to-use-dind,-localhost-&-gitlab-ci/
 date: 2022-12-21
 tags:
   - gitlab

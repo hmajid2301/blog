@@ -1,7 +1,6 @@
 ---
 title: How to Use Cachix Devenv to Setup Developer Environments
 date: 2023-08-26
-canonicalURL: https://haseebmajid.dev/posts/2023-08-24-how-to-use-cachix-devenv-to-setup-developer-environments
 tags:
   - nix
   - devenv

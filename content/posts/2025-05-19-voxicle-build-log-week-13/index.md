@@ -1,7 +1,6 @@
 ---
 title: Voxicle Build Log 13
 date: 2025-05-19
-canonicalURL: https://haseebmajid.dev/posts/2025-05-19-voxicle-build-log-week-13
 tags:
   - voxicle
   - buildinpublic

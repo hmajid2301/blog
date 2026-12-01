@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to fix `structuredClone` to work on Netlify SvelteKit Site"
-canonicalURL: https://haseebmajid.dev/posts/2023-01-23-til-how-to-fix-`structuredclone`-to-work-on-netlify-sveltekit-site/
 date: 2023-01-23
 tags:
   - netlify

@@ -1,7 +1,6 @@
 ---
 title: Go Feedback Week 3
 date: 2025-03-10
-canonicalURL: https://haseebmajid.dev/posts/2025-03-10-go-feedback-week-3
 tags:
   - gofeedback
   - buildinpublic

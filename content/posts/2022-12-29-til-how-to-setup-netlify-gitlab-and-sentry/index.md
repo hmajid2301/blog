@@ -1,6 +1,5 @@
 ---
 title: "TIL: How to Setup Netlify, Gitlab And Sentry"
-canonicalURL: https://haseebmajid.dev/posts/2022-12-29-til-how-to-setup-netlify,-gitlab-and-sentry/
 date: 2022-12-29
 tags:
   - gitlab

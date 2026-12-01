@@ -1,7 +1,6 @@
 ---
 title: "TIL: How to Fix Issue With Dropbar and Auto Session"
 date: 2025-03-22
-canonicalURL: https://haseebmajid.dev/posts/2025-03-22-til-fix-issue-with-dropbar-and-auto-session
 tags:
   - neovim
   - dropbar

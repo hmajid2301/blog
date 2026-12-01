@@ -1,7 +1,6 @@
 ---
 title: Voxicle Week 6
 date: 2025-03-31
-canonicalURL: https://haseebmajid.dev/posts/2025-03-31-voxicle-week-6
 tags:
   - gofeedback
   - voxicle

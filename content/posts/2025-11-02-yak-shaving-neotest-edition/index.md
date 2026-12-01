@@ -1,7 +1,6 @@
 ---
 title: "Yak Shaving: Neotest Edition"
 date: "2025-11-02"
-canonicalURL: https://haseebmajid.dev/posts/2025-11-02-yak-shaving-neotest-edition
 tags:
   - nix
   - nvim

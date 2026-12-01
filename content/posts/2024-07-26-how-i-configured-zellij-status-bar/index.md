@@ -1,7 +1,6 @@
 ---
 title: How I Configured Zellij Status Bar
 date: 2024-07-26
-canonicalURL: https://haseebmajid.dev/posts/2024-07-26-how-i-configured-zellij-status-bar
 tags:
   - zellij
   - nix

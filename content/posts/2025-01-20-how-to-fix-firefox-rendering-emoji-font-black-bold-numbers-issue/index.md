@@ -1,7 +1,6 @@
 ---
 title: How to Fix Firefox Rendering Emoji Font (NixOS)
 date: 2025-01-20
-canonicalURL: https://haseebmajid.dev/posts/2025-01-20-how-to-fix-firefox-rendering-emoji-font-black-bold-numbers-issue
 tags:
   - firefox
   - nixos

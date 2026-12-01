@@ -1,6 +1,5 @@
 ---
 title: "TIL: About Conditional Gitconfigs"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-12-til-about-conditional-gitconfigs/
 date: 2022-11-12
 tags:
   - git

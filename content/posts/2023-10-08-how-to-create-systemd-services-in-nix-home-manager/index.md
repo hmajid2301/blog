@@ -1,7 +1,6 @@
 ---
 title: How to Create Systemd Services in Nix Home Manager
 date: 2023-10-08
-canonicalURL: https://haseebmajid.dev/posts/2023-10-08-how-to-create-systemd-services-in-nix-home-manager
 tags:
   - nix
   - home-manager

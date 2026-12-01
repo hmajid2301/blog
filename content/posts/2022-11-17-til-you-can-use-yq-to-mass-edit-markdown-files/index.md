@@ -1,6 +1,5 @@
 ---
 title: "TIL: You can use Use `yq` to Mass Edit Markdown Files"
-canonicalURL: https://haseebmajid.dev/posts/2022-11-17-til-you-can-use-yq-to-mass-edit-markdown-files/
 date: 2022-11-17
 tags:
   - frontmatter

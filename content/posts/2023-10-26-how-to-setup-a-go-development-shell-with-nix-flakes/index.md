@@ -1,7 +1,6 @@
 ---
 title: How to Setup a Go Development Shell With Nix Flakes
 date: 2023-10-26
-canonicalURL: https://haseebmajid.dev/posts/2023-10-26-how-to-setup-a-go-development-shell-with-nix-flakes
 tags:
   - nix
   - nixos

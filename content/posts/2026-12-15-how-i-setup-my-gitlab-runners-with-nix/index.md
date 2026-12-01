@@ -1,7 +1,6 @@
 ---
 title: How I Setup My GitLab Runners With Nix
 date: "2026-12-15"
-canonicalURL: https://haseebmajid.dev/posts/2026-12-15-how-i-setup-my-gitlab-runners-with-nix
 tags:
   - nix
   - gitlab
