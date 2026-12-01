@@ -470,7 +470,7 @@ yarn run android
 
 Here is a GIF of the app running.
 
-![Demo App](images/demo.gif)
+![Demo App](images/demo.mp4#gif)
 
 ## Appendix
 

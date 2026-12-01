@@ -210,7 +210,7 @@ All we have to do is open our `package.json` and edit the `android-package` scri
 `"android-package": "cd android && ./gradlew bundleRelease"`. So essentially we change the Gradle target from
 `assembleRelease` to `bundleRelease` and that it.
 
-![Example GitLab CI job](images/gitlab.gif)
+![Example GitLab CI job](images/gitlab.mp4#gif)
 
 ---
 

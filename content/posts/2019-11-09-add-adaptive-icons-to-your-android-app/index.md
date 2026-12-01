@@ -30,7 +30,7 @@ To add adaptive icons to your application do the following;
 - Select `Next` (bottom right)
 - Select `Finish`
 
-![Android Studio](images/android-studio.gif)
+![Android Studio](images/android-studio.mp4#gif)
 
 You can find the new files in `android/app/src/main/res` sub-folders
 

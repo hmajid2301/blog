@@ -92,7 +92,7 @@ It looks something like this:
 In my case when I press the `/` key it opens up the menu, and the menu can be nested for better organisation.
 But I use it to access common commands I run. Below you can see some of the commands behind sub-menus.
 
-![Which Key GIF](images/which-key.gif)
+![Which Key GIF](images/which-key.mp4#gif)
 
 Overall I am very happy with this extension it does take a while to customise but it provides a ton of value.
 I would work out which commands you use a lot and cannot/do not want to put behind a shortcut.
@@ -115,7 +115,7 @@ and would miss not having them.
 Arguably the most important extensions and this is why vscode beats out any other editor. You can have
 PETS in vscode! Your own pets you can play with.
 
-![vscode pets](images/vscode-pets.gif)
+![vscode pets](images/vscode-pets.mp4#gif)
 
 ## Settings
 
@@ -223,7 +223,7 @@ This means we can access normal mode by pressing `j + j` instead of `<ESC>` key.
 
 This allows us to ident and outdent without needing to keep reselecting the visual block.
 
-![Outdent Indent vim](images/outdent-indent.gif)
+![Outdent Indent vim](images/outdent-indent.mp4#gif)
 
 #### Easymotion
 
@@ -247,7 +247,7 @@ which will allow us to move anywhere in the document.
 }
 ```
 
-![easymotion](images/easymotion.gif)
+![easymotion](images/easymotion.mp4#gif)
 
 #### Normal Key Bindings
 

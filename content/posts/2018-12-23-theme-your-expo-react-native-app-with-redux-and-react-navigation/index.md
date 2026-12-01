@@ -363,7 +363,7 @@ This is an example of one of our screens, it's very simple just the page name an
 
 ## Example
 
-![example](images/example.gif)
+![example](images/example.mp4#gif)
 
 Here is an example of the app running, as you can see there are two ways we can toggle the theme. We
 could use the button click, or change tabs.

@@ -81,7 +81,7 @@ You can find out how to do that [here](https://docs.gitlab.com/ee/user/profile/p
 the example above I have set the private token in my CI/CD variables as `GITLAB_PRIVATE_TOKEN` but you can also pass in the
 `--private-token` argument instead.
 
-![CI/CD Variables in Gitlab CI](images/ci-vars.gif)
+![CI/CD Variables in Gitlab CI](images/ci-vars.mp4#gif)
 
 If you use `registry.gitlab.com/gitlab-automation-toolkit/gitlab-auto-mr` this Docker image, the cli tool already
 comes preinstalled with all of the dependencies as well. Else you can also install it manually using

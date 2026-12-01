@@ -115,7 +115,7 @@ So it changes depending on where the sun is. For example, 15 minutes before the 
 and then after the sunset it will change it to another wallpaper you just need to set up a directory will wallpapers
 named `1.jpg`, `2.jpg` ...
 
-![Wallpaper](images/wallpaper.gif)
+![Wallpaper](images/wallpaper.mp4#gif)
 
 Where my directory looks like (ignore the png files you don't need those):
 

@@ -16,7 +16,7 @@ detailed post about how to connect two VMs together
 it might as well be running on the host machine (Windows). Also in this example, I will be testing
 this on an Android device.
 
-![Original Image: https://maraaverick.rbind.io/2017/11/docker-izing-your-work-in-r/ and https://tutuappapkdownload.com/expo-apk/](images/docker-nyan.gif)
+![Original Image: https://maraaverick.rbind.io/2017/11/docker-izing-your-work-in-r/ and https://tutuappapkdownload.com/expo-apk/](images/docker-nyan.mp4#gif)
 
 ## Prerequisites
 

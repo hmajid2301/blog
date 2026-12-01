@@ -24,15 +24,14 @@
 
   {{- if $img -}}
     {{- if eq $img.MediaType.MainType "video" -}}
-      {{- $originalGIF := .Page.Resources.GetMatch (printf "%s.gif" (strings.TrimSuffix (path.Ext $dest) $dest)) -}}
+      {{- $animation := eq $url.Fragment "gif" -}}
       <figure>
         <video class="video-shortcode" preload="metadata" controls aria-label="{{ $.Text }}"
           {{ with $.Title }}title="{{ . }}"{{ end }}
-          {{ with $originalGIF }}autoplay muted loop playsinline width="{{ .Width }}" height="{{ .Height }}"{{ end }}>
+          {{ if $animation }}autoplay muted loop playsinline{{ end }}>
           <source src="{{ $img.RelPermalink }}" type="{{ $img.MediaType.Type }}" />
           There should have been a video here but your browser does not seem to
           support it.
-          {{ with $originalGIF }}<a href="{{ .RelPermalink }}">View original animation</a>{{ end }}
         </video>
       </figure>
     {{- else -}}

@@ -13,7 +13,7 @@ nested in a Tab Navigator, nested within a Drawer Navigator.
 
 This might sound a bit complicated so let's take a look gif below.
 
-![GIF of App](images/app.gif)
+![GIF of App](images/app.mp4#gif)
 
 We have three main pages in the Drawer Navigator Home (purple), Settings (red) and About (blue) pages. Inside
 the Home page, we have a Tab Navigator which has two pages, PageA (purple) and PageB (green). Within PageA we have a

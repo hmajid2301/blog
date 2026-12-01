@@ -27,7 +27,7 @@ Also, as an aside, people think it looks "cool" and you'll get many questions at
 
 ## OptiNix
 
-![OptiNix Demo](images/optinix_demo.gif)
+![OptiNix Demo](images/optinix_demo.mp4#gif)
 
 I finish my CLI tool [OptiNix](https://gitlab.com/hmajid2301/optinix). Which was one made to practice some more Golang
 in my spare time, and build a tool I could actually use. Find Nix options from the CLI. There are a few issues

@@ -6,7 +6,7 @@ tags:
   - react
 ---
 
-![Search Gif](images/main.gif)
+![Search Gif](images/main.mp4#gif)
 
 Let's take a look at how we can add offline local search 🔍 to a Gatsby blog. There are two main types of search we can
 use an offline search like `elasticlunr` and external API search engines like `ElasticSearch`. These are typically more

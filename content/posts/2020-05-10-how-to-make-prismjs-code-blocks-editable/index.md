@@ -6,7 +6,7 @@ tags:
   - javascript
 ---
 
-![demo](images/main.gif)
+![demo](images/main.mp4#gif)
 
 In this article, we will go over how you can make PrismJS (syntax highlighted) code blocks editable.
 

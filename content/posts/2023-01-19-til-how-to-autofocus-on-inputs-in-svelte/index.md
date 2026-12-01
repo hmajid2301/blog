@@ -14,7 +14,7 @@ In this post, I will show you how you can autofocus on input that is in a child 
 So in my use case, I want the user to click a button to add a "collection" and then it will show the input
 and immediately focus on it. Which looks something like this:
 
-![Autofocus Input](images/autofocus.gif)
+![Autofocus Input](images/autofocus.mp4#gif)
 
 So how can we do this?
 

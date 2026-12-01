@@ -40,7 +40,7 @@ DevTools console. In the normal React Native debugger console you won't be able 
 from the WebView. You can only view them by exploring DevTools for Remote devices. As far as I can tell you cannot
 use breakpoints in WebViews but still this is better than nothing.
 
-![Figure 3: Open DevTools for Remote devices](images/devtools.gif)
+![Figure 3: Open DevTools for Remote devices](images/devtools.mp4#gif)
 
 ## Appendix
 

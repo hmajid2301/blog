@@ -51,7 +51,7 @@ Our project structure will look something like this:
 
 This setup will look very similar to the tutorial [available here](https://firebase.google.com/docs/functions/get-started).
 
-![Firebase Pizza](images/firebase.gif)
+![Firebase Pizza](images/firebase.mp4#gif)
 
 ### Firebase Misc Files
 

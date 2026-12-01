@@ -53,7 +53,7 @@ I was able to get my debugger running.
 
 ![Figure 2: Run/Debug Configuration settings.](images/webstorm-configuration.png)
 
-![Figure 3: WebStorm; Starting the Debugger](images/webstorm.gif)
+![Figure 3: WebStorm; Starting the Debugger](images/webstorm.mp4#gif)
 
 ## Visual Studio Code
 
@@ -99,7 +99,7 @@ I was able to get my debugger running.
 
 - Swap to "Debug Console" tab to see the debugger
 
-![Figure 4: Visual Studio Code; Starting the Debugger.](images/visual-studio-code.gif)
+![Figure 4: Visual Studio Code; Starting the Debugger.](images/visual-studio-code.mp4#gif)
 
 ## Appendix
 

@@ -65,7 +65,7 @@ CLI tools that I use often include:
 
 ### Wallpaper
 
-![Wallpaper GIF](images/wallpaper.gif)
+![Wallpaper GIF](images/wallpaper.mp4#gif)
 
 I wanted to have wallpaper that changes with the day, I slightly changed the [sunpaper script](https://github.com/hexive/sunpaper).
 Which is a great script because it changes depending on the time of day i.e. when sunsets/rises.

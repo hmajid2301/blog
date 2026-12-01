@@ -71,7 +71,7 @@ exp android
 That's it you should see your app running on the Genymotion Android emulator now. You can see how to start the
 application below in Figure 4.
 
-![Figure 4: Starting Expo application on Android emulator](images/connecting.gif)
+![Figure 4: Starting Expo application on Android emulator](images/connecting.mp4#gif)
 
 ## Appendix
 
