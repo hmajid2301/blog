@@ -20,7 +20,7 @@ jobs:
           fetch-depth: 0
       - run: nix develop -c ./scripts/fetch-monolisa.sh
       - run: nix develop -c hugo --printPathWarnings 2>&1 | tee build.log; test ${PIPESTATUS[0]} -eq 0
-      - run: "! grep -E 'ERROR|deprecated' build.log"
+      - run: "! grep -E 'WARN|ERROR|deprecated' build.log"
       - run: |
           test -s public/index.html
           test -s public/fonts/monolisa/woff2/0-normal.woff2
