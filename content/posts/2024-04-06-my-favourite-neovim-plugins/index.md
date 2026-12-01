@@ -3,7 +3,6 @@ title: My Favourite Neovim Plugins
 date: 2024-04-06
 tags:
   - neovim
-  - nvim
 ---
 
 In this post, I will go over some of my Neovim plugins I really like that aren't as well known. So I won't really be

@@ -3,7 +3,7 @@ title: My Development Workflow With Alacritty Fish Tmux Nvim
 date: 2023-05-02
 tags:
   - dotfiles
-  - nvim
+  - neovim
   - tmux
   - fish
 series:

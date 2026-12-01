@@ -3,7 +3,7 @@ title: "Yak Shaving: Neotest Edition"
 date: "2025-11-02"
 tags:
   - nix
-  - nvim
+  - neovim
   - neotest
 ---
 

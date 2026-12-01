@@ -5,7 +5,6 @@ tags:
   - tailwindcss
   - lsp
   - neovim
-  - nvim
   - nix
   - nixicle
 ---

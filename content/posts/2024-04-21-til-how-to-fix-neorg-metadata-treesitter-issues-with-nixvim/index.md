@@ -3,7 +3,7 @@ title: "TIL: How to Fix Neorg Metadata Treesitter Issues With Nixvim"
 date: 2024-04-21
 tags:
   - nix
-  - nvim
+  - neovim
   - nixvim
 series:
   - TIL

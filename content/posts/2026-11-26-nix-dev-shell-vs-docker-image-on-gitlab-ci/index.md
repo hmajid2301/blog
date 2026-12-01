@@ -5,7 +5,7 @@ tags:
   - nix
   - docker
   - gitlab
-  - ci
+  - ci-cd
 ---
 
 My GitLab runner runs on a NixOS VPS and mounts the host's Nix store into every job container, to speed up jobs by

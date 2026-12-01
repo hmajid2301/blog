@@ -7,7 +7,6 @@ tags:
   - gatsby
   - storybook
   - tailwind
-  - storybook
   - babel
   - typescript
 ---

@@ -2,7 +2,7 @@
 title: "TIL: How to Cancel Stale Pipelines in GitLab CI"
 date: 2024-09-15
 tags:
-  - gitlab-ci
+  - ci-cd
   - gitlab
 series:
   - TIL

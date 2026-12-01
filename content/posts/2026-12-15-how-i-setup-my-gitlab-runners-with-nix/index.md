@@ -4,7 +4,7 @@ date: "2026-12-15"
 tags:
   - nix
   - gitlab
-  - ci
+  - ci-cd
   - homelab
   - nixicle
 ---

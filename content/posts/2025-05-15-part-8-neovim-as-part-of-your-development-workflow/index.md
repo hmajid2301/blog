@@ -3,7 +3,6 @@ title: "Part 8: Neovim as Part of Your Development Workflow"
 date: 2025-05-15
 tags:
   - neovim
-  - nvim
 series:
   - Setup Your Development Workflow
 ---

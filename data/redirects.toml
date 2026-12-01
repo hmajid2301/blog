@@ -78,3 +78,11 @@ new = "/tags/ci-cd/index.xml"
 [[paths]]
 old = "/tags/cd/index.xml"
 new = "/tags/ci-cd/index.xml"
+
+[[paths]]
+old = "/tags/gitlab-ci/index.xml"
+new = "/tags/ci-cd/index.xml"
+
+[[paths]]
+old = "/tags/nvim/index.xml"
+new = "/tags/neovim/index.xml"
