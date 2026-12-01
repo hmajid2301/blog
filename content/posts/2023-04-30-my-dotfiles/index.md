@@ -14,7 +14,7 @@ This post is a quick introduction to
 These dotfiles are out of date check out my updated ones [here](/posts/2023-05-04-my-dotfiles-ii/)
 {{< /notice >}}
 
-# Dotfiles
+## Dotfiles
 
 :house: My dotfiles setup using [Dotbot](https://github.com/anishathalye/dotbot/).
 

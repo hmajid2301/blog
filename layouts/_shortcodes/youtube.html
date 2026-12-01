@@ -21,4 +21,5 @@
     <span class="lite-youtube-tag">{{ cond $isTalk "TALK RECORDING" "VIDEO" }}</span>
     <button class="lite-youtube-load" type="button" hidden><span class="lite-youtube-play" aria-hidden="true"></span><span class="lite-youtube-label">Play {{ cond $isTalk "recording" "video" }}</span><span class="lite-youtube-sr">: {{ $title }}</span></button>
   </div>
+  <figcaption><a href="https://www.youtube.com/watch?v={{ $id }}{{ if gt $start 0 }}&t={{ $start }}s{{ end }}" aria-label="Watch {{ $title }} on YouTube">Watch on YouTube</a></figcaption>
 </figure>

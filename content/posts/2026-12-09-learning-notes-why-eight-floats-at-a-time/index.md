@@ -1,7 +1,6 @@
 ---
 title: "Learning Notes: Why Eight Floats at a Time?"
 date: "2026-12-09"
-canonicalURL: https://haseebmajid.dev/posts/2026-12-09-learning-notes-why-eight-floats-at-a-time
 tags:
   - go
   - simd

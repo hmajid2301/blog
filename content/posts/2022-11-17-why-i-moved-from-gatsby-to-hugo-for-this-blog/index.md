@@ -7,7 +7,7 @@ tags:
   - blog
   - me
 ---
-# About This Site
+## About This Site
 
 This site was built with [hugo](https://gohugo.io/) and the [PaperModX Theme](https://github.com/hmajid2301/hugo-PaperModX) (using a fork of a fork at the moment).
 
@@ -15,7 +15,7 @@ I decided to go with an existing theme rather than creating my own this time, to
 site a more consistent feel. I am no designer and I felt my last website (v3), really felt like a bunch of different
 websites thrown together. It was a great way to learn React, TailwindCSS and a bunch of other technologies.
 
-## Technologies Used
+### Technologies Used
 
 - [Hugo](https://gohugo.io/)
 	- [PaperModX Theme](https://github.com/hmajid2301/hugo-PaperModX)

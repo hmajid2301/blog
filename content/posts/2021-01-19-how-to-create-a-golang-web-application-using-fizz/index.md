@@ -9,7 +9,7 @@ tags:
 ---
 
 
-# Background
+## Background
 
 A bit of background before we start the article. When I develop a Python web service I use the
 [Connexion library created by Zalando](https://github.com/zalando/connexion). It's a great library which is built on top of
@@ -24,7 +24,7 @@ Anyways short story aside, recently I started learning Golang and developing a s
 However, I discovered (at least at the time of writing) there was no equivalent library to Connexion. The closest
 library I could find was Fizz.
 
-## What is Fizz?
+### What is Fizz?
 
 Fizz almost works the opposite way Connexion does. It generates an OAS
 file from our code. Now again I prefer the Connexion approach because we just use
@@ -38,7 +38,7 @@ This solves the problem of our code getting out-of-date with the specification.
 Fizz also uses other libraries behind the scenes to help us reduce the boilerplate code similiar to
 how Connexion works.
 
-# Web Service
+## Web Service
 
 Now onto the real meat and potatoes of this article. We will create three different endpoints:
 
@@ -46,7 +46,7 @@ Now onto the real meat and potatoes of this article. We will create three differ
 * GET /pet/{name}: Get information about a single pet
 * PUT /pet/{name}: Update information about a single pet
 
-## Structure
+### Structure
 
 ```bash
 
@@ -62,16 +62,16 @@ This helps to de-couple the application's various layers. You could, for example
 turn into a CLI application at a later date. Using the core code you already have.
 {{< /notice >}}
 
-## Dependencies
+### Dependencies
 
 The main dependency for this project is [Fizz](https://github.com/wI2L/fizz). Simply run `go get github.com/wI2L/fizz` to
 install it.
 
-## internal
+### internal
 
 The main logic of our web service will be stored within the `internal` folder.
 
-### server
+#### server
 
 This folder contains all the logic related to the web service itself. This will include
 models (data structure returned to the client) and the controllers, which are functions
@@ -81,7 +81,7 @@ that will handle the various requests sent by clients. They act as an "interface
 The Fizz library abstracts away routing partially for us, more on this later.
 {{< /notice >}}
 
-#### models
+##### models
 
 This folder contains all the data structure and data types that will be received by the application
 from the client or sent back to the client from the application. For example:
@@ -125,7 +125,7 @@ type PetInput struct {
 This model is used when we need to pass both a Pet struct in the body of a request and also a query parameter. Again
 we will see exactly how we use this model a bit later.
 
-#### controllers
+##### controllers
 
 The controllers folder contains the main web service logic for the application. It contains the one function for every
 route/endpoint you have in your application. Let's take a look at the maintenance controller first
@@ -254,7 +254,7 @@ i.e. `json` or `query` etc.
 Again we can ignore the logic of the function itself. It's not supposed to be very complicated. Just more of an
 example of how we can use Fizz, with more complicated HTTP requests.
 
-#### routes.go
+##### routes.go
 
 This file is where we link the routes to their specific handler functions (using Tonic). This is also where we
 provide most of the data that will be used to populate the OAS file.
@@ -414,11 +414,11 @@ what type of HTTP status code to return to the client depending on the error thr
 
 Ok, that's the main part of our application so how do we start our web service?
 
-## cmd
+### cmd
 
 In our cmd folder, we have the `main.go` file.
 
-### main.go
+#### main.go
 
 The `main.go` file, as is good practice in Golang, is used to start our application.
 

@@ -85,11 +85,11 @@ and I wanted to set the refresh rate of each separately. Whereas XServer treats 
 
 Note your mileage may vary, and you may well have issues with Wayland, especially if you are using an Nvidia GPU.
 
-# Setup
+## Setup
 
 One of the things I like about NixOS is it makes it straightforward to add new packages and config.
 
-## flake input
+### flake input
 
 First, update our flake inputs to add Hyprland.
 
@@ -97,7 +97,7 @@ First, update our flake inputs to add Hyprland.
 hyprland.url = "github:hyprwm/Hyprland";
 ```
 
-## home-manager
+### home-manager
 
 So, having a look at my `hyprland.nix` file:
 
@@ -372,12 +372,12 @@ binde = SUPERALT, j, resizeactive, 0 20
 
 Finally, we have a bunch of commands for resizing windows, either using the keyboard or our mouse (sometimes we all feel lazy).
 
-## NixOS
+### NixOS
 
 Setting up Hyprland using home-manager is not enough, we also need to set it in NixOS. The main thing being is we need
 to import `inputs.hyprland.nixosModules.default`. This sets up a bunch of stuff we will need, such as polkit etc.
 
-### greetd
+#### greetd
 
 Then finally, we need a way to launch Hyprland when we log in, I decided to use `greetd` to do that for us.
 Here, we tell it to run the `Hyprland` command for the user `haseeb` (I have set up auto-login).
@@ -400,7 +400,7 @@ Here, we tell it to run the `Hyprland` command for the user `haseeb` (I have set
 }
 ```
 
-## Other Apps
+### Other Apps
 
 That's it in terms of setting up Hyprland; however, there are some tools that we should look at setting up with Hyprland
 to make it more usable and closer to a desktop environment such as Gnome.

@@ -7,7 +7,7 @@ series:
   - TIL
 ---
 
-# What is a TIL post?
+## What is a TIL post?
 
 ![TIL](images/til.jpg)
 

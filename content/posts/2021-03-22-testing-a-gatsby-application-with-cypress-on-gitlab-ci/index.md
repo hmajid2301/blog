@@ -11,28 +11,28 @@ tags:
 
 In this blog post, we will go over how we can automatically test a Gatsby site end-to-end (e2e), using Cypress on Gitlab CI.
 
-# Introduction
+## Introduction
 
-## Gatsby
+### Gatsby
 
 [Gatsby](https://www.gatsbyjs.com) is a static site generator (SSG) built upon React. It allows us to create "blazing" fast websites.
 In this example, we will use a simple blog starter template available and add a Cypress test.
 
-## Cypress
+### Cypress
 
 > Fast, easy and reliable testing for anything that runs in a browser. - Cypress README
 
 [Cypress](http://cypress.io/) allows us to test a web application, how a real user would use the application.
 Cypress will be used to test our Gatsby application, though if it's a site you can test it using Cypress.
 
-## Gitlab CI
+### Gitlab CI
 
 [Gitlab CI](https://docs.gitlab.com/ee/ci/) is a continuous integration pipeline that will allow us to run our
 tests automatically, such as when we merge code into the master branch.
 
-# Getting Started
+## Getting Started
 
-## Gatsby
+### Gatsby
 
 Create a new Gatsby site, using this default Gatsby starter:
 
@@ -41,7 +41,7 @@ gatsby new gatsby-starter-blog https://github.com/gatsbyjs/gatsby-starter-blog
 cd gatsby-starter-blog
 ```
 
-### (Optional) Typescript
+#### (Optional) Typescript
 
 Adding Typescript to a Gatsby web application.
 
@@ -87,7 +87,7 @@ Then create a new file `tsconfig.json` (in the project root, where the `gatsby-c
 }
 ```
 
-## Cypress
+### Cypress
 
 Now to finally add Cypress to our application so we can test it. First, install the dependencies.
 
@@ -129,7 +129,7 @@ in the terminal (the browser runs in headless mode). Where we will run `test:e2e
 the `start-server-and-test` command to start our Gatsby server using `yarn develop`. Then we run `cy:run` to
 start our tests.
 
-### Structure
+#### Structure
 
 Create a new folder called `cypress` which will look something like this.
 
@@ -218,7 +218,7 @@ module.exports = (on, config) => {
 
 Now finally let's create our tests folder `mkdir -p cypress/e2e`.
 
-### cypress-axe
+#### cypress-axe
 
 In this blog post we won't go over any complicated Cypress test we will simply use `cypress-axe` to test
 the accessibility of our (a11y) of our website.
@@ -249,7 +249,7 @@ We can now run our tests locally by running this command:
 yarn run test:e2e
 ```
 
-## Gitlab CI
+### Gitlab CI
 
 Now how can we automate this, so the tests will run say every time we make changes on the master branch to make
 sure we haven't broken any a11y. Create a new `.gitlab-ci.yml` or add the following job to an existing CI file.
