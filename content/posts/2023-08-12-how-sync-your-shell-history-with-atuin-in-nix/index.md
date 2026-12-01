@@ -24,7 +24,7 @@ It supports the main shells:
 ## Setup
 
 Now let's see how we can setup this up on our Nix machine, in this example I will be using home-manager. There is a
-[home-manager module](https://mipmip.github.io/home-manager-option-search/?query=atuin) which makes setting up Atuin a lot easier.
+[home-manager module](https://home-manager-options.extranix.com/?query=atuin) which makes setting up Atuin a lot easier.
 
 We can create a new file called `atuin.nix` which looks a bit like this:
 

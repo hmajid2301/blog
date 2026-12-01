@@ -14,7 +14,7 @@ series:
 In this second part of the series, we will look at how we can not set up NixOS past installation. How we can install
 software and various other tools. After part 1 we should have NixOS installed, mind you since I've written that blog
 post I found a way to create a custom ISO image from my Nix config. This ISO contains a custom install script,
-the main advantage being able to use a tool called [disko](https://github.com/diskonauts/disko) to partition our disks.
+the main advantage being able to use a tool called [disko](https://github.com/nix-community/disko) to partition our disks.
 Anyway, I will probably write another post in the future going over how you can do this in another blog post.
 
 {{< notice type="info" title="My NixOS Config Explored" >}}
@@ -28,7 +28,7 @@ Heavily inspired by [Misterio77](https://github.com/Misterio77/nix-config)
 
 Currently, we have a single configuration file at `/etc/nixos/configuration.nix`. However, to edit this file we need sudo
 permissions, we also cannot easily put it into a git repository and share this configuration with other machines.
-One potential to this solution is to use [Nix Flakes](https://nixos.org/flake-manual.html).
+One potential to this solution is to use [Nix Flakes](https://nix.dev/concepts/flakes).
 
 ## Flakes
 
@@ -273,7 +273,7 @@ that doesn't require root permissions [^1]. This includes things like:
 - tmux
 
 If I can configure it via home manager I will. You can find a full list of
-[home manager options here](https://mipmip.github.io/home-manager-option-search/).
+[home manager options here](https://home-manager-options.extranix.com/).
 
 Where the `home.nix` file acts like a `configuration.nix` but for home manager.
 

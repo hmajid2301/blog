@@ -44,7 +44,7 @@ to be successfully running (green ticks) before this can happen, however.
 
 [Gitlab CI](https://docs.gitlab.com/ee/ci/), is defined as a YAML file. In the file, we define "jobs" which can do various
 different task. You can read more [here](https://docs.gitlab.com/ee/user/project/pages/getting_started_part_four.html).
-Full [reference docs here](https://docs.gitlab.com/ee/ci/yaml/README.html), which details all the different parameters we
+Full [reference docs here](https://docs.gitlab.com/ci/yaml/), which details all the different parameters we
 can use. To use Gitlab CI within our projects is very straight forward, create a new file `.gitlab-ci.yml` in our project
 root and then define our jobs (we will see this a bit later in the article).
 
@@ -110,7 +110,7 @@ one of them being `CI_COMMIT_REF_SLUG`.
 
 We then define a variable `DOCKER_DRIVER: overlay2`, this helps speed our
 docker containers a bit because by default it uses `vfs` which is slower
-[learn more here](https://docs.gitlab.com/ce/ci/docker/using_docker_build.html#using-the-overlayfs-driver).
+[learn more here](https://docs.docker.com/engine/storage/drivers/overlayfs-driver/).
 
 Finally, we define `before_script` which will run before every job unless we specify a
 `before_script` within the jobs themselves. In this example, we install our node_modules
@@ -276,7 +276,7 @@ tests:unit:
 
 Finally, almost the same as the job above, except it only runs on the `master` branch it gets the
 code coverage from unit tests and stores the result using `coverage` (with some Regex). Where the `coverage` script is
-defined as `jest --coverage` in `package.json`. [More information here](https://docs.gitlab.com/ee/user/project/pipelines/settings.html#test-coverage-parsing).
+defined as `jest --coverage` in `package.json`. [More information here](https://docs.gitlab.com/ci/testing/code_coverage/).
 The code coverage can be shown on a badge, such as [here](https://gitlab.com/hmajid2301/stegappasaurus/badges/master/coverage.svg).
 
 ```yaml
@@ -372,7 +372,7 @@ cd android && ./gradlew publish --track production
 ```
 
 Finally we make the `assets` and `build` folders available as
-[artifacts](https://docs.gitlab.com/ee/user/project/pipelines/job_artifacts.html) for jobs in future stages.
+[artifacts](https://docs.gitlab.com/ci/jobs/job_artifacts/) for jobs in future stages.
 
 ```yaml
 publish:android:package:

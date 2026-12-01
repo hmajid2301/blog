@@ -45,4 +45,4 @@ bindi=,XF86AudioMicMute,exec, volume --toggle-mic
 
 That's it!
 
-[^1]: https://wiki.hyprland.org/hyprland-wiki/pages/Configuring/Binds/#bind-flags
+[^1]: https://wiki.hypr.land/0.53.0/configuring/binds/#bind-flags

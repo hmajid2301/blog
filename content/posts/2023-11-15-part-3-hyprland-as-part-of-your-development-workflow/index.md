@@ -249,7 +249,7 @@ The next bit, we specify our Hyprland options in Nix:
 
 For now, using the options available in home-manager, I enable Hyprland. Then basically the rest of the config is in
 `extraConfig`, we just pass it a string, and it writes it to the `~/.config/hypr/hyprland.conf`.
-More options here: https://mipmip.github.io/home-manager-option-search/?query=hyprland
+More options here: https://home-manager-options.extranix.com/?query=hyprland
 
 > At some point Hyprland may be configured differently using, https://github.com/spikespaz/hyprland-nix
 
@@ -419,4 +419,4 @@ gone on long enough for now! In the next main part, we will look at which termin
 ## Appendix
 
 - [My Hyprland Nix Config, at the time of writing](https://gitlab.com/hmajid2301/dotfiles/-/blob/59bf75086353721f1c6902e5811ac30b6148faff/home-manager/desktops/wms/hyprland.nix)
-- [Hyprland Wiki](https://wiki.hyprland.org/0.19.1beta)
+- [Hyprland Wiki](https://wiki.hypr.land/)

@@ -307,7 +307,7 @@ and a dotfiles script. It ended up slowing me down more than providing value.
 I think Nix Flakes/devenv provides a good middle ground. They are also naturally far more reproducible than docker containers
 or dev containers.
 
-**P.S:** At some point I will try out [devbox](https://www.jetpack.io/devbox/docs/) and normal
+**P.S:** At some point I will try out [devbox](https://github.com/jetify-com/devbox) and normal
 [ nix flakes ](https://github.com/the-nix-way/dev-templates).
 
 That's It! We set up a devenv!

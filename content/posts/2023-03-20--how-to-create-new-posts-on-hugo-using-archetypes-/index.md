@@ -113,6 +113,6 @@ tags: []
 - [Inspired by this post](https://randomgeekery.org/post/2017/07/hugo-archetype-templates/)
 
 [^1]: https://gohugo.io/content-management/archetypes/
-[^2]: https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference
+[^2]: https://gohugo.io/functions/time/format/
 [^3]: https://gohugo.io/content-management/page-bundles/
 [^4]: https://taskfile.dev/

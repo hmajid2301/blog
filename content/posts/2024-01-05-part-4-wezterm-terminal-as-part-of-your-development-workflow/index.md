@@ -172,4 +172,4 @@ where I found the original.
 
 But that's about it, to be honest!
 
-[^1]: https://wezfurlong.org/wezterm/features.html
+[^1]: https://wezterm.org/features.html

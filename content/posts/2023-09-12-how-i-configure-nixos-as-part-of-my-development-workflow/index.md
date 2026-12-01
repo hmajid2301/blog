@@ -361,7 +361,7 @@ For example, we can take a look my `programs/fzf.nix` expression:
 }
 ```
 
-We can find a set of [home-manager options here](https://mipmip.github.io/home-manager-option-search/?query=fzf).
+We can find a set of [home-manager options here](https://home-manager-options.extranix.com/?query=fzf).
 Not everything is here (especially nixvim).
 
 That's It! I didn't go into lots of specifics in this article but more a general view of how I go about configuring
@@ -371,4 +371,4 @@ my system. Hopefully, it made it more clear how I use NixOS. And even a bit of N
 
 - [My dotfiles](https://gitlab.com/hmajid2301/dotfiles/-/tree/3e35e17bab99518ba4136c552a9de790daf9ae0d)
 - [Misterio77's Repo](https://github.com/Misterio77/nix-config)
-- [home-manager options super useful](https://mipmip.github.io/home-manager-option-search/?query=fzf)
+- [home-manager options super useful](https://home-manager-options.extranix.com/?query=fzf)

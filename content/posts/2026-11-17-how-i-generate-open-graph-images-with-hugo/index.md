@@ -6,7 +6,7 @@ tags:
   - opengraph
 ---
 
-I've been using [tcardgen](https://github.com/LordMathis/tcardgen) to generate the cover images for my posts. It
+I've been using [tcardgen](https://github.com/Ladicle/tcardgen) to generate the cover images for my posts. It
 works, but it's another command to remember to run whenever I write a new post, and the generated images end up
 committed to the repo. Also it was some code I needed to "maintain", I'm always a fan of deleting code.
 

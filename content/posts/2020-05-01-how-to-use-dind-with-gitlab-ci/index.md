@@ -55,7 +55,7 @@ variables:
 In our first couple of lines, we define some variables which will be used by all our jobs (the variables are global).
 We define a variable `DOCKER_DRIVER: overlay2`, this helps speed our Docker containers a bit because by default it
 uses `vfs` which is slower
-[learn more here](https://docs.gitlab.com/ce/ci/docker/using_docker_build.html#using-the-overlayfs-driver).
+[learn more here](https://docs.docker.com/engine/storage/drivers/overlayfs-driver/).
 
 ```yaml
 random-job:
