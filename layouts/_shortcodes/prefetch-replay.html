@@ -1,45 +1,56 @@
+{{- .Page.Store.Set "hasPrefetchReplay" true -}}
 <style>
-  .prefetch-replay table { width: 100%; table-layout: fixed; font-size: .85em; }
-  .prefetch-replay td, .prefetch-replay th { padding: .35rem; }
-  .prefetch-replay .work { background: var(--code-bg); }
-  .prefetch-replay .fetch { border-block: 2px solid currentColor; }
-  .prefetch-replay .wait { border: 1px dashed currentColor; }
-  .prefetch-replay button { padding: .35rem .7rem; border: 1px solid; border-radius: .25rem; }
-  @media (prefers-reduced-motion: reduce) { .prefetch-replay button { display: none; } }
+.prefetch-replay{scroll-margin-top:6rem}
+.prefetch-timeline{display:block;width:100%;height:auto;margin:.5rem 0 1rem;font:600 22px var(--lab-mono);fill:var(--lab-text)}
+.prefetch-timeline .run-label{font-size:23px;font-weight:800}
+.prefetch-timeline .tick-rule{stroke:var(--lab-rule);stroke-dasharray:3 7}
+.prefetch-timeline .tick-focus{fill:transparent;stroke:transparent;stroke-width:3;transition:fill .18s ease,stroke .18s ease}
+.prefetch-timeline .active-tick .tick-focus{fill:var(--code-bg);stroke:var(--lab-accent)}
+.prefetch-timeline .active-tick .tick-label{fill:var(--lab-accent);font-weight:800}
+.prefetch-timeline .work rect{fill:var(--lab-accent)}
+.prefetch-timeline .work text{fill:var(--lab-bg)}
+.prefetch-timeline .fetch rect{fill:var(--lab-card);stroke:var(--lab-accent);stroke-width:2}
+.prefetch-timeline .wait rect{fill:var(--lab-card);stroke:var(--lab-muted);stroke-width:2;stroke-dasharray:6 5}
+.prefetch-timeline .idle{fill:var(--lab-muted)}
+.prefetch-timeline .idle rect{fill:none}
+.prefetch-replay .step-buttons{display:flex;flex-wrap:wrap;gap:.5rem}
+.prefetch-replay button{border:1px solid var(--lab-rule);border-radius:.3rem;padding:.35rem .65rem;color:var(--lab-text)}
+.prefetch-replay button[aria-disabled=true]{opacity:.5}
+.prefetch-replay [hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.prefetch-timeline .tick-focus{transition:none}}
 </style>
 <figure class="prefetch-replay">
-  <button type="button" hidden>▶ Play the timeline</button>
-  <table>
-    <thead><tr><th scope="col">Elapsed</th><th scope="col">0–1 tick</th><th scope="col">1–2 ticks</th><th scope="col">2–3 ticks</th></tr></thead>
-    <tbody>
-      <tr><th scope="rowgroup" colspan="4">Without prefetch</th></tr>
-      <tr><th scope="row">CPU</th><td class="work">Scan B</td><td class="wait">Wait</td><td class="wait">Wait</td></tr>
-      <tr><th scope="row">Memory</th><td>Idle</td><td class="fetch">Fetch C (1/2)</td><td class="fetch">Fetch C (2/2)</td></tr>
-    </tbody>
-    <tbody>
-      <tr><th scope="rowgroup" colspan="4">With prefetch</th></tr>
-      <tr><th scope="row">CPU</th><td class="work">Scan B</td><td class="wait">Wait</td><td class="work">Read C</td></tr>
-      <tr><th scope="row">Memory</th><td class="fetch">Fetch C (1/2)</td><td class="fetch">Fetch C (2/2)</td><td>Idle</td></tr>
-    </tbody>
-  </table>
-  <figcaption>Both runs start after reading C’s address from B. The fetch takes two ticks either way. With prefetch, the first tick happens while the CPU is still scanning B.</figcaption>
+<h3>Watch the fetch overlap the scan</h3>
+  <svg class="prefetch-timeline" viewBox="0 0 640 356" role="img" aria-labelledby="prefetch-title-{{ .Ordinal }} prefetch-desc-{{ .Ordinal }}">
+    <title id="prefetch-title-{{ .Ordinal }}">CPU and memory activity with and without prefetching</title>
+    <desc id="prefetch-desc-{{ .Ordinal }}">Without prefetch, the CPU scans B for one tick, then waits for C for two ticks. With prefetch, the two-tick fetch starts during the scan, so the CPU can read C in the third tick.</desc>
+    <g class="timeline-step" data-step="0"><rect class="tick-focus" x="117" y="4" width="166" height="334" rx="8"/><text class="tick-label" text-anchor="middle" x="200" y="31">Tick 1</text></g>
+    <g class="timeline-step" data-step="1"><rect class="tick-focus" x="285" y="4" width="166" height="334" rx="8"/><text class="tick-label" text-anchor="middle" x="368" y="31">Tick 2</text></g>
+    <g class="timeline-step" data-step="2"><rect class="tick-focus" x="453" y="4" width="166" height="334" rx="8"/><text class="tick-label" text-anchor="middle" x="536" y="31">Tick 3</text></g>
+    <path class="tick-rule" d="M116 45V337"/>
+    <path class="tick-rule" d="M284 45V337"/>
+    <path class="tick-rule" d="M452 45V337"/>
+    <path class="tick-rule" d="M620 45V337"/>
+    <text class="run-label" x="7" y="73">Without prefetch</text><text x="7" y="113">CPU</text><text x="7" y="166">Memory</text>
+    <g class="work"><rect x="121" y="85" width="158" height="42" rx="5"/><text text-anchor="middle" x="200.0" y="113">Scan B</text></g>
+    <g class="wait"><rect x="289" y="85" width="326" height="42" rx="5"/><text text-anchor="middle" x="452.0" y="113">Wait</text></g>
+    <g class="fetch"><rect x="289" y="138" width="326" height="42" rx="5"/><text text-anchor="middle" x="452.0" y="166">Fetch C</text></g>
+    <g class="idle"><rect x="121" y="138" width="158" height="42" rx="5"/><text text-anchor="middle" x="200.0" y="166">Idle</text></g>
+    <text class="run-label" x="7" y="219">With prefetch</text><text x="7" y="259">CPU</text><text x="7" y="312">Memory</text>
+    <g class="work"><rect x="121" y="231" width="158" height="42" rx="5"/><text text-anchor="middle" x="200.0" y="259">Scan B</text></g>
+    <g class="wait"><rect x="289" y="231" width="158" height="42" rx="5"/><text text-anchor="middle" x="368.0" y="259">Wait</text></g>
+    <g class="fetch"><rect x="121" y="284" width="326" height="42" rx="5"/><text text-anchor="middle" x="284.0" y="312">Fetch C</text></g>
+    <g class="idle"><rect x="457" y="284" width="158" height="42" rx="5"/><text text-anchor="middle" x="536.0" y="312">Idle</text></g>
+    <g class="work"><rect x="457" y="231" width="158" height="42" rx="5"/><text text-anchor="middle" x="536.0" y="259">Read C</text></g>
+  </svg>
+<figcaption>
+  <p>Both runs start just after reading C’s address from B.</p>
+<p class="step-caption" aria-live="polite" hidden></p>
+<ol class="step-transcript">
+<li>Both runs scan B. With prefetch, memory starts fetching C during that same tick.</li>
+<li>Without prefetch, C’s fetch is just starting. With prefetch, it’s already halfway done.</li>
+<li>The prefetch run can read C while the other run is still waiting.</li>
+</ol>
+<div class="step-buttons" hidden><button type="button">← Previous</button><button type="button">Next →</button><button type="button">Restart</button></div>
+</figcaption>
 </figure>
-<script>
-  (() => {
-    const figure = document.currentScript.previousElementSibling;
-    const play = figure.querySelector('button');
-    const cells = [...figure.querySelectorAll('td')];
-    if (!cells[0].animate) return;
-
-    let animations = [];
-    play.hidden = false;
-    play.addEventListener('click', () => {
-      animations.forEach(animation => animation.cancel());
-      animations = cells.map((cell, index) => cell.animate(
-        [{ opacity: 0.15 }, { opacity: 1 }],
-        { duration: 250, delay: (index % 3) * 950, fill: 'backwards' }
-      ));
-      play.textContent = '↻ Replay the timeline';
-    });
-  })();
-</script>

@@ -87,6 +87,11 @@
 {{- $search := slice (resources.Get "js/fuse.basic.min.js") (resources.Get "js/fastsearch.js" | js.Build) | resources.Concat "assets/js/search.js" | minify | fingerprint }}
 <script defer crossorigin="anonymous" src="{{ $search.RelPermalink }}" integrity="{{ $search.Data.Integrity }}"></script>
 
+{{- if .Store.Get "hasPrefetchReplay" }}
+{{- $prefetch := resources.Get "js/prefetch-replay.js" | minify | fingerprint }}
+<script defer src="{{ $prefetch.RelPermalink }}" integrity="{{ $prefetch.Data.Integrity }}"></script>
+{{- end }}
+
 {{- range slice "js/code-tabs.js" "js/lite-youtube.js" "js/sidenotes.js" "js/reduced-motion.js" }}
 {{- $component := resources.Get . | minify | fingerprint }}
 <script defer src="{{ $component.RelPermalink }}" integrity="{{ $component.Data.Integrity }}"></script>
