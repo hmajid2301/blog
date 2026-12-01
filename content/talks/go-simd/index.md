@@ -4,6 +4,8 @@ date: 2026-11-17
 tags:
   - go
   - simd
+series:
+  - Go Performance
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false

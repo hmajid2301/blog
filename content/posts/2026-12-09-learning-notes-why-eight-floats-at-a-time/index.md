@@ -8,6 +8,7 @@ series:
   - TIL
   - Learning Notes
   - Learning About SIMD
+  - Go Performance
 ---
 
 *Learning Notes are short posts about the bit I got stuck on, the example I tried, and what made it click.*

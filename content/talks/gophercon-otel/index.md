@@ -4,6 +4,8 @@ date: 2025-07-15
 tags:
   - go
   - monitoring
+series:
+  - Go Performance
 conference: "GopherCon UK"
 ShowToc: false
 ShowReadingTime: false

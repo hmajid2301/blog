@@ -5,6 +5,7 @@
     {{- range partial "til-pages.html" . }}{{ $tilLinks = $tilLinks | append .RelPermalink }}{{ end }}
   {{- end }}
   {{- $isTerm := eq .Kind "term" }}
+  {{- if .Params.trail }}{{ $pages = $pages.ByDate }}{{ end }}
   <header class="page-header">
     <h1>{{ if eq .Data.Singular "tag" }}#{{ .Title | lower }}{{ else }}{{ .Title }}{{ end }}
       {{- if or $isTerm (eq .Section "posts") }} <small>· {{ len $pages }} {{ cond (eq (len $pages) 1) (cond $isTerm "entry" "post") (cond $isTerm "entries" "posts") }}{{ with .OutputFormats.Get "rss" }} · <a class="tag-rss" href="{{ .RelPermalink }}">RSS ↗</a>{{ end }}</small>{{ end }}</h1>

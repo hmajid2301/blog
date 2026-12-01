@@ -8,6 +8,8 @@ tags:
   - postgres
   - pgx
   - lettucego
+series:
+  - Go Performance
 ---
 
 ## Introduction
