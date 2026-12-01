@@ -1,25 +1,8 @@
 {{ with .page }}
   <meta property="og:title" content="{{ $.pageTitle }}" />
-  <meta
-    property="og:description"
-    content="{{ with .Description }}
-      {{ . }}
-    {{ else }}
-      {{ if .IsPage }}
-        {{ .Summary }}
-      {{ else }}
-        {{ with site.Params.description }}{{ . }}{{ end }}
-      {{ end }}
-    {{ end }}"
-  />
-  <meta
-    property="og:type"
-    content="{{ if .IsPage }}
-      article
-    {{ else }}
-      website
-    {{ end }}"
-  />
+  {{- $description := .Description | default (cond .IsPage .Summary site.Params.description) }}
+  <meta property="og:description" content="{{ $description }}" />
+  <meta property="og:type" content="{{ cond .IsPage "article" "website" }}" />
   <meta property="og:url" content="{{ .Permalink }}" />
   {{- $og := partialCached "og-image.html" . .RelPermalink -}}
   {{- with $og }}
