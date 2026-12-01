@@ -22,7 +22,6 @@
         {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }}
       />
     {{ end }}
-    {{- /* Posts written ahead of a future date carry an earlier git lastmod. */}}
     {{ with cond (.Lastmod.Before .PublishDate) .PublishDate .Lastmod }}
       <meta
         property="article:modified_time"
