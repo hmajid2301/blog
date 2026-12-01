@@ -70,7 +70,7 @@
   "inLanguage": {{ .Language.Lang | default "en-us" | jsonify | safeJS }},
   "image": {{ (partialCached "og-image.html" . .RelPermalink).Permalink | absURL | jsonify | safeJS }},
   "datePublished": {{ .PublishDate | jsonify | safeJS }},
-  "dateModified": {{ .Lastmod | jsonify | safeJS }},
+  "dateModified": {{ cond (.Lastmod.Before .PublishDate) .PublishDate .Lastmod | jsonify | safeJS }},
   "author":
   {
     "@type": "Person",
