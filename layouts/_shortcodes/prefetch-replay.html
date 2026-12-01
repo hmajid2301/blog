@@ -1,0 +1,45 @@
+<style>
+  .prefetch-replay table { width: 100%; table-layout: fixed; font-size: .85em; }
+  .prefetch-replay td, .prefetch-replay th { padding: .35rem; }
+  .prefetch-replay .work { background: var(--code-bg); }
+  .prefetch-replay .fetch { border-block: 2px solid currentColor; }
+  .prefetch-replay .wait { border: 1px dashed currentColor; }
+  .prefetch-replay button { padding: .35rem .7rem; border: 1px solid; border-radius: .25rem; }
+  @media (prefers-reduced-motion: reduce) { .prefetch-replay button { display: none; } }
+</style>
+<figure class="prefetch-replay">
+  <button type="button" hidden>▶ Play the timeline</button>
+  <table>
+    <thead><tr><th scope="col">Elapsed</th><th scope="col">0–1 tick</th><th scope="col">1–2 ticks</th><th scope="col">2–3 ticks</th></tr></thead>
+    <tbody>
+      <tr><th scope="rowgroup" colspan="4">Without prefetch</th></tr>
+      <tr><th scope="row">CPU</th><td class="work">Scan B</td><td class="wait">Wait</td><td class="wait">Wait</td></tr>
+      <tr><th scope="row">Memory</th><td>Idle</td><td class="fetch">Fetch C (1/2)</td><td class="fetch">Fetch C (2/2)</td></tr>
+    </tbody>
+    <tbody>
+      <tr><th scope="rowgroup" colspan="4">With prefetch</th></tr>
+      <tr><th scope="row">CPU</th><td class="work">Scan B</td><td class="wait">Wait</td><td class="work">Read C</td></tr>
+      <tr><th scope="row">Memory</th><td class="fetch">Fetch C (1/2)</td><td class="fetch">Fetch C (2/2)</td><td>Idle</td></tr>
+    </tbody>
+  </table>
+  <figcaption>Both runs start after reading C’s address from B. The fetch takes two ticks either way. With prefetch, the first tick happens while the CPU is still scanning B.</figcaption>
+</figure>
+<script>
+  (() => {
+    const figure = document.currentScript.previousElementSibling;
+    const play = figure.querySelector('button');
+    const cells = [...figure.querySelectorAll('td')];
+    if (!cells[0].animate) return;
+
+    let animations = [];
+    play.hidden = false;
+    play.addEventListener('click', () => {
+      animations.forEach(animation => animation.cancel());
+      animations = cells.map((cell, index) => cell.animate(
+        [{ opacity: 0.15 }, { opacity: 1 }],
+        { duration: 250, delay: (index % 3) * 950, fill: 'backwards' }
+      ));
+      play.textContent = '↻ Replay the timeline';
+    });
+  })();
+</script>
