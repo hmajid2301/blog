@@ -58,7 +58,7 @@
   "@type": "BlogPosting",
   "headline": {{ $.pageTitle | plainify | jsonify | safeJS }},
   "name": {{ .Title | plainify | jsonify | safeJS }},
-  "description": {{ with .Description | plainify }}{{ . | jsonify | safeJS }}{{ else }}{{ .Summary | plainify | jsonify | safeJS }}{{ end -}},
+  "description": {{ partialCached "description.html" . .RelPermalink | jsonify | safeJS }},
   "keywords": [
     {{- if .Params.keywords }}
     {{ range $i, $e := .Params.keywords }}{{ if $i }}, {{ end }}{{ $e | jsonify | safeJS }}{{ end }}
@@ -96,7 +96,7 @@
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": {{ .Title | plainify | jsonify | safeJS }},
-  "description": {{ with .Description | plainify }}{{ . | jsonify | safeJS }}{{ else }}{{ .Summary | plainify | jsonify | safeJS }}{{ end -}},
+  "description": {{ partialCached "description.html" . .RelPermalink | jsonify | safeJS }},
   "url": {{ .Permalink | jsonify | safeJS }},
   "inLanguage": {{ .Language.Lang | default "en-us" | jsonify | safeJS }},
   "image": {{ (partialCached "og-image.html" . .RelPermalink).Permalink | absURL | jsonify | safeJS }},

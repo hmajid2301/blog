@@ -1,6 +1,6 @@
 {{ with .page }}
   <meta property="og:title" content="{{ $.pageTitle }}" />
-  {{- $description := .Description | default (cond .IsPage .Summary site.Params.description) }}
+  {{- $description := partialCached "description.html" . .RelPermalink }}
   <meta property="og:description" content="{{ $description }}" />
   <meta property="og:type" content="{{ cond .IsPage "article" "website" }}" />
   <meta property="og:url" content="{{ .Permalink }}" />

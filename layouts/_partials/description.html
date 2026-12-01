@@ -1,0 +1,9 @@
+{{- $d := .Description -}}
+{{- if not $d -}}
+  {{- if or .IsPage .IsSection -}}
+    {{- $d = .Summary | default (printf "%s - %s" .Title site.Title) -}}
+  {{- else -}}
+    {{- $d = site.Params.description -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($d | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 160) -}}

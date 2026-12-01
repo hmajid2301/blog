@@ -21,9 +21,8 @@
     {{- range $i, $e := .Params.keywords }}{{ if $i }}, {{ end }}{{ $e }}{{ end }} {{- else }}
     {{- range $i, $e := .Params.tags }}{{ if $i }}, {{ end }}{{ $e }}{{ end }} {{- end -}}">
 {{- end }}
-<meta name="description" content="{{- with .Description }}{{ . }}{{- else }}{{- if or .IsPage .IsSection}}
-    {{- .Summary | default (printf "%s - %s" .Title  site.Title) }}{{- else }}
-    {{- with site.Params.description }}{{ . }}{{- end }}{{- end }}{{- end -}}">
+{{- $description := partialCached "description.html" . .RelPermalink }}
+<meta name="description" content="{{ $description }}">
 <meta name="author" content="{{ site.Params.author }}">
 <link rel="canonical" href="{{ if .Params.canonicalURL -}} {{ trim .Params.canonicalURL " " }} {{- else -}} {{ .Permalink }} {{- end }}">
 {{- /* Styles */}}
@@ -45,7 +44,7 @@
 {{- end }}
 <meta name="twitter:image:alt" content="{{ .Title }} — {{ site.Title }}" />
 <meta name="twitter:title" content="{{ $pageTitle }}" />
-<meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end -}}" />
+<meta name="twitter:description" content="{{ $description }}" />
 {{- partial "templates/opengraph.html" (dict "page" . "pageTitle" $pageTitle) }}
 {{- partial "templates/schema_json.html" (dict "page" . "pageTitle" $pageTitle) }}
 <noscript>
