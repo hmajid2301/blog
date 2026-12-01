@@ -1,5 +1,4 @@
 baseURL = "https://haseebmajid.dev/"
-relativeURLs = true
 title = "Haseeb Majid"
 pagination.pagerSize = 25
 enableRobotsTXT = true
