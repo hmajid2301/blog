@@ -14,14 +14,7 @@ use a SOCKS5 proxy. Without using a SOCKS proxy, I would need to do something sh
 
 ### Example Setup
 
-```mermaid
-graph LR
-  A[Local Machine] -->|ssh| B[Server A]
-  B -->|ssh| C[Server B]
-  subgraph Firewall
-    C
-  end
-```
+![Two SSH hops: the local machine connects to Server A, then Server A connects to Server B behind the firewall.](ssh-hop.svg)
 
 First, I would need to SSH onto an intermediate server (`Server A`), which I have connectivity to from my local machine.
 Then on that intermediate server, I would need to SSH onto the production server. So this intermediate server needs
@@ -83,20 +76,7 @@ behind a firewall, such as an authentication server's GUI etc. You can read more
 proxy, in your browser [here](https://ma.ttias.be/socks-proxy-linux-ssh-bypass-content-filters/).
 The diagram gives us a visual of what we've just done.
 
-```mermaid
-graph LR
-    subgraph Local Machine
-        A[TCP Port :8123]
-        B[SSH Client]
-    end
-
-    subgraph Remote Server
-        C[Server A]
-    end
-
-    B -->|Opens Port| A
-    B -->|SSH Tunnel| C
-```
+![The local SSH client opens TCP port 8123 and tunnels traffic to Server A.](socks-tunnel.svg)
 
 ## Proxychains
 
@@ -121,22 +101,7 @@ socks5 127.0.0.1 8123
 Edit the configuration file as shown above, `socks5 127.0.0.1 8123`. Adjust the port `8123` to whatever port you set above.
 Now that `proxychains` is setup. This is what our setup now looks like:
 
-```mermaid
-graph LR
-    subgraph Local Machine
-      A[TCP Port :8123]
-      B[SSH Client]
-      D[Proxychains]
-    end
-
-    subgraph Remote Server
-      C[Server A]
-    end
-
-    D -->|Connects to| A
-    B -->|Opens Port| A
-    B -->|SSH Tunnel| C
-```
+![ProxyChains connects to local port 8123, where the SSH client accepts traffic and tunnels it to Server A.](proxychains-setup.svg)
 
 ### Examples
 
@@ -175,28 +140,7 @@ What is essentially going on here is that traffic is being sent from our `Local 
 connect to `Server B` and pass traffic to the server. This in effect makes it seem our `Local Machine` can connect
 directly to `Server B`.
 
-```mermaid
-graph LR
-    subgraph Local Machine
-      A[TCP Port :8123]
-      B[SSH Client]
-      D[Proxychains]
-    end
-
-    subgraph Remote Server
-      C[Server A]
-      E[Server B]
-    end
-
-    subgraph Firewall
-      E
-    end
-
-    D -->|Connects to| A
-    B -->|Opens Port| A
-    B -->|SSH Tunnel| C
-    C -->|TCP Connection| E
-```
+![Traffic goes from ProxyChains to the local SSH tunnel, then through Server A to Server B behind the firewall.](proxychains-request.svg)
 
 So overall we have something as described in the diagram above!
 

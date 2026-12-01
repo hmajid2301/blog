@@ -53,33 +53,4 @@
 
 </article>
 
-{{ if .Page.Store.Get "hasMermaid" }}
-  <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"
-          integrity="sha384-WmdflGW9aGfoBdHc4rRyWzYuAjEmDwMdGdiPNacbwfGKxBW/SO6guzuQ76qjnSlr"
-          crossorigin="anonymous"></script>
-  <script>
-    // Theme diagrams from the active palette; re-render when the palette or mode changes.
-    (() => {
-      const nodes = [...document.querySelectorAll('.mermaid')];
-      nodes.forEach(n => { n.dataset.src = n.textContent; });
-      const render = () => {
-        const css = getComputedStyle(document.documentElement);
-        const v = name => css.getPropertyValue(name).trim();
-        mermaid.initialize({ startOnLoad: false, theme: 'base', themeVariables: {
-          darkMode: document.documentElement.dataset.mode === 'dark',
-          background: v('--lab-bg'), fontFamily: v('--lab-mono'),
-          primaryColor: v('--lab-card'), primaryTextColor: v('--lab-text'), primaryBorderColor: v('--lab-accent'),
-          lineColor: v('--lab-muted'), textColor: v('--lab-text'),
-          clusterBkg: 'transparent', clusterBorder: v('--lab-rule'),
-          edgeLabelBackground: v('--lab-bg'), tertiaryColor: v('--lab-bg'),
-        } });
-        nodes.forEach(n => { n.removeAttribute('data-processed'); n.textContent = n.dataset.src; });
-        mermaid.run({ nodes });
-      };
-      render();
-      new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode', 'data-theme'] });
-    })();
-  </script>
-{{ end }}
-
 {{- end }}{{/* end main */}}
