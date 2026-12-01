@@ -7,7 +7,7 @@
   {{- $isTerm := eq .Kind "term" }}
   <header class="page-header">
     <h1>{{ if eq .Data.Singular "tag" }}#{{ .Title | lower }}{{ else }}{{ .Title }}{{ end }}
-      {{- if or $isTerm (eq .Section "posts") }} <small>· {{ len $pages }} {{ if eq (len $pages) 1 }}post{{ else }}posts{{ end }}{{ with .OutputFormats.Get "rss" }} · <a class="tag-rss" href="{{ .RelPermalink }}">RSS ↗</a>{{ end }}</small>{{ end }}</h1>
+      {{- if or $isTerm (eq .Section "posts") }} <small>· {{ len $pages }} {{ cond (eq (len $pages) 1) (cond $isTerm "entry" "post") (cond $isTerm "entries" "posts") }}{{ with .OutputFormats.Get "rss" }} · <a class="tag-rss" href="{{ .RelPermalink }}">RSS ↗</a>{{ end }}</small>{{ end }}</h1>
     {{- with .Description }}<div class="post-description">{{ . | markdownify }}</div>{{ end }}
     {{- if not (or $isTerm (eq .Section "posts")) }}{{ partial "inline_links.html" . }}{{ end }}
   </header>
@@ -24,7 +24,7 @@
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
       <div>
         <h2><a class="lab-card-link" href="{{ .RelPermalink }}">{{ .Title }}{{ if .Draft }} <sup>[Draft]</sup>{{ end }}{{ if .Weight }} <sup>[Pinned]</sup>{{ end }}</a></h2>
-        {{- if in $tilLinks .RelPermalink }} <span class="lab-chip">TIL</span>{{ end }}
+        {{- if in $tilLinks .RelPermalink }} <span class="lab-chip">TIL</span>{{ else if and $isTerm (eq .Section "talks") }} <span class="lab-chip">Talk</span>{{ end }}
         {{- if not (.Param "hideSummary") }}<p>{{ partial "entry-summary.html" . | truncate 160 }}</p>{{ end }}
       </div>
       <span class="lab-arrow" aria-hidden="true">↗</span>
