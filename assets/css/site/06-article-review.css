@@ -85,12 +85,12 @@ html[data-design] .main .toc li li a { padding-inline-start: 34px; color: var(--
 html[data-design] .main .toc li li li a { padding-inline-start: 54px; }
 html[data-design] .toc li a code { font-size: .85em; background: none; padding: 0; }
 html[data-design] .main .toc li a:is(.active, :hover, :focus-visible) {
-  outline: 0;
   background: color-mix(in srgb, var(--lab-accent) 18%, transparent);
   box-shadow: inset 3px 0 var(--lab-accent);
-  color: var(--lab-accent);
+  color: var(--lab-text);
   text-decoration: none;
 }
+html[data-design] .main .toc li a:focus-visible { outline-offset: -2px; }
 html[data-design] .post-content {
   max-width: 68ch;
   font-weight: 450;
@@ -145,6 +145,7 @@ html[data-design][data-design] .lab-neovim[data-code-lang='sql'] { --cb-lang: va
 html[data-design][data-design] .lab-neovim:is([data-code-lang='bash'], [data-code-lang='sh'], [data-code-lang='shell'], [data-code-lang='fish'], [data-code-lang='console']) { --cb-lang: var(--nv-green); }
 html[data-design][data-design] .lab-neovim > .highlight { border-radius: 0 10px 0 0; overflow: hidden; }
 html[data-design][data-design] .lab-neovim pre { background: transparent; }
+html[data-design] .lab-neovim :is(pre, .copy-code):focus-visible { outline-offset: -2px; }
 html[data-design][data-design] .lab-neovim pre code {
   padding: 16px 20px;
   font-size: 13.5px;
