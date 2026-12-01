@@ -1,6 +1,8 @@
 ---
 title: TIL - How to Escape Single Quotes in Nix Indented Strings
 date: "2026-11-13"
+verifiedDate: "2026-12-01"
+verifiedWith: Nix 2.35.6 and Bash 5.3.15
 tags:
   - nix
   - bash
@@ -34,6 +36,10 @@ pkgs.writeShellScript "list-files" ''
 The `'''` in the Nix string becomes `''` in the generated Bash script. So the empty quotes are preserved without
 ending the Nix string.
 
-That's it!
+Run the generated script in a directory containing just `one file.txt`. Expected output is one line, with the space in the filename intact:
+
+```text
+./one file.txt
+```
 
 [^1]: https://nix.dev/manual/nix/stable/language/string-literals

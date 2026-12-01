@@ -1,6 +1,7 @@
 ---
 title: Why I moved from Gatsby to Hugo for this blog?
 date: 2022-11-17
+supersededBy: /posts/2026-12-01-why-i-built-my-own-hugo-theme-for-this-blog
 tags:
   - hugo
   - gatsby

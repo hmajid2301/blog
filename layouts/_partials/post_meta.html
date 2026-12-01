@@ -9,6 +9,10 @@
   {{- if (.Param "ShowReadingTime") }}<span>{{ .ReadingTime }} min read</span>{{ end }}
   {{- if (.Param "ShowWordCount") }}<span>{{ lang.FormatNumber 0 .WordCount }} words</span>{{ end }}
 </div>
+{{- with .Params.verifiedDate }}
+{{- $verified := time.AsTime . }}
+<p>Last verified <time datetime="{{ $verified.Format "2006-01-02" }}">{{ $verified.Format "02 Jan 2006" }}</time>{{ with $.Params.verifiedWith }} · {{ . }}{{ end }}</p>
+{{- end }}
 {{- end }}
 {{- with .GetTerms "tags" }}
 <div class="post-tags" aria-label="Tags">

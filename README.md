@@ -55,6 +55,10 @@ The theme started as a fork of PaperModX and is now a standalone theme in `layou
 - Series, TIL, talks, projects, `/uses` and a site-history page.
 - Privacy-friendly page views with self-hosted Umami.
 
+### Authoring notes
+
+- For a tutorial you’ve rerun, add `verifiedDate: "YYYY-MM-DD"` and optionally `verifiedWith` with the tool and version. An older post can point to a newer guide with `supersededBy: /posts/<bundle-name>`.
+
 ## Appendix
 
 - [Blog icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/blog)

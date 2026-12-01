@@ -1,6 +1,8 @@
 ---
 title: TIL - How to Combine Audio and Video Without Re-encoding
 date: "2026-11-20"
+verifiedDate: "2026-12-01"
+verifiedWith: FFmpeg 9.0.2
 tags:
   - ffmpeg
 series:
@@ -24,6 +26,17 @@ again. The `-n` stops ffmpeg from overwriting an existing output file.
 Note the codecs need to be supported by the output container. In my case the video was H.264 and the audio was AAC,
 which both work in an MP4.
 
-That's it!
+To confirm that `combined.mp4` contains both streams, run:
+
+```bash
+ffprobe -v error -show_entries stream=codec_type -of csv=p=0 combined.mp4
+```
+
+Expected output:
+
+```text
+video
+audio
+```
 
 [^1]: https://ffmpeg.org/ffmpeg.html#Streamcopy

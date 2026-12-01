@@ -2,6 +2,12 @@
 {{- if and (eq .Section "posts") (ge $years 3) (not .Params.evergreen) -}}
 <aside class="outdated-notice" role="note">
   <span class="outdated-tag">// {{ $years }} years old</span>
-  <p>Written {{ .PublishDate.Format "January 2006" }}. Tools and APIs have likely moved on since, so check the current docs before copying code.</p>
+  <p>Written {{ .PublishDate.Format "January 2006" }}. Tools and APIs have likely moved on since, so check the current docs before copying code.
+    {{- with .Params.supersededBy }}{{ with site.GetPage . }}
+      {{- if and (not .Draft) (not (.PublishDate.After now)) (or .ExpiryDate.IsZero (.ExpiryDate.After now)) }}
+        Newer guide: <a href="{{ .RelPermalink }}">{{ .Title }}</a>.
+      {{- end }}
+    {{- end }}{{ end }}
+  </p>
 </aside>
 {{- end -}}
