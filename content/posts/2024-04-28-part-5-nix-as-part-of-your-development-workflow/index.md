@@ -4,7 +4,6 @@ date: 2024-04-28
 tags:
   - nix
   - dotfiles
-  - snowfall
 series:
   - Setup Your Development Workflow
 ---

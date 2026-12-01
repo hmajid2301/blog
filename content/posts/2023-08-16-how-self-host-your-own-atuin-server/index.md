@@ -4,7 +4,7 @@ date: 2023-08-16
 tags:
   - atuin
   - shell
-  - fly.io
+  - ci-cd
 series:
   - Atuin with NixOS
 ---

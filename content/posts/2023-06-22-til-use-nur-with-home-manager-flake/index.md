@@ -4,7 +4,6 @@ date: 2023-06-22
 tags:
   - nix
   - home-manager
-  - nur
 series:
   - TIL
 ---

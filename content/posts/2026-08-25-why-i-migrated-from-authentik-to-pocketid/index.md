@@ -5,8 +5,7 @@ tags:
   - homelab
   - traefik
   - nixos
-  - pocketid
-  - tinyauth
+  - auth
   - opentofu
 ---
 

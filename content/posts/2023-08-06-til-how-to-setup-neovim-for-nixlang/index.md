@@ -2,7 +2,7 @@
 title: "TIL: How to Setup Neovim for Nixlang"
 date: 2023-08-06
 tags:
-  - nixlang
+  - nix
   - neovim
 series:
   - TIL

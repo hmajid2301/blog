@@ -3,7 +3,6 @@ title: My current VSCode Setup (Extensions and Settings)
 date: 2022-10-16
 tags:
   - vscode
-  - setup
 ---
 
 Today I will go over my current VSCode setup covering both extensions and settings.

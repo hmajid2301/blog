@@ -5,7 +5,7 @@ tags:
   - homelab
   - traefik
   - nixos
-  - authentik
+  - auth
   - nixicle
 ---
 

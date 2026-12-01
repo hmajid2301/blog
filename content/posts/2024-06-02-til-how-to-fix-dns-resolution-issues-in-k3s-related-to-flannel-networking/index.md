@@ -3,7 +3,6 @@ title: "TIL: How to Fix DNS Resolution Issues in K3s Related to Flannel Networki
 date: 2024-06-02
 tags:
   - k3s
-  - flannel
 series:
   - Setup Raspberry Pi Cluster with K3S and NixOS
   - TIL

@@ -3,7 +3,6 @@ title: How To Create A Custom NixOS ISO
 date: 2024-02-04
 tags:
   - nixos
-  - iso
 ---
 
 ## Introduction

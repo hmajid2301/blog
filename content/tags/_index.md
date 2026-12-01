@@ -1,0 +1,26 @@
+---
+title: Tags
+aliases:
+  - /tags/setup/
+  - /tags/setup/page/1/
+  - /tags/config/
+  - /tags/config/page/1/
+  - /tags/structure/
+  - /tags/structure/page/1/
+  - /tags/code-organisation/
+  - /tags/code-organisation/page/1/
+  - /tags/dot/
+  - /tags/dot/page/1/
+  - /tags/env/
+  - /tags/env/page/1/
+  - /tags/bug/
+  - /tags/bug/page/1/
+  - /tags/ux/
+  - /tags/ux/page/1/
+  - /tags/devex/
+  - /tags/devex/page/1/
+  - /tags/performance/
+  - /tags/performance/page/1/
+  - /tags/generators/
+  - /tags/generators/page/1/
+---

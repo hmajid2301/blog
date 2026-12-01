@@ -3,9 +3,7 @@ title: How to Setup a New PC With Lanzaboote, TPM Decryption, sops-nix, Imperman
 date: 2025-12-31
 tags:
   - nixos
-  - lanzaboote
   - nixos-anywhere
-  - impermanence
   - sops-nix
   - nixicle
 ---

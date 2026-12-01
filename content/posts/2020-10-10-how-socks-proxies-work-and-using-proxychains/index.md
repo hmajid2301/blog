@@ -2,10 +2,7 @@
 title: How SOCKS proxies work and using ProxyChains
 date: 2020-10-10
 tags:
-  - proxychains
-  - socks
   - networking
-  - proxy
 ---
 In this article, we will go over how you can use `proxychains` to proxy our traffic through a socks proxy.
 

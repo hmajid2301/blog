@@ -2,9 +2,9 @@
 title: How to Configure Kitty on Nix to Show Emojis
 date: 2024-08-06
 tags:
-  - kitty
+  - terminal
   - nix
-  - stylix
+  - nixos
 ---
 
 

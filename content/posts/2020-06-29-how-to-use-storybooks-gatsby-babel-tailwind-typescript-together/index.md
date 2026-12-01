@@ -6,8 +6,8 @@ series:
 tags:
   - gatsby
   - storybook
-  - tailwind
-  - babel
+  - tailwindcss
+  - javascript
   - typescript
 ---
 Recently I started to re-design my website, I decided to use this as an opportunity to learn some new technologies

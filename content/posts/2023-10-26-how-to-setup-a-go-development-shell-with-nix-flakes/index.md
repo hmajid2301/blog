@@ -5,7 +5,6 @@ tags:
   - nix
   - nixos
   - flakes
-  - devshells
   - go
 ---
 

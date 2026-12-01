@@ -1,7 +1,8 @@
 ---
 title: What is a TIL Post?
 date: 2022-11-11
-tags: []
+tags:
+  - blog
 series:
   - TIL
 ---

@@ -1,6 +1,9 @@
 ---
 title: "What I learnt building a web app with Go and HTMX"
 date: 2026-08-12
+tags:
+  - go
+  - htmx
 conference: "GopherCon UK"
 ShowToc: false
 ShowReadingTime: false

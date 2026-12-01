@@ -2,7 +2,6 @@
 title: Speaking Tips I Have Learnt From Conferences
 date: 2024-12-15
 tags:
-  - conference
   - speaking
 ---
 

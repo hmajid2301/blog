@@ -3,7 +3,6 @@ title: What does yield do in Python
 date: 2020-11-30
 tags:
   - python
-  - generators
   - yield
   - pytest
 ---

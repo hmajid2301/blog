@@ -1,6 +1,9 @@
 ---
 title: "An Introduction to Pocketbase: A Go Based Backend"
 date: 2023-05-31
+tags:
+  - go
+  - pocketbase
 conference: "London Gophers"
 ShowToc: false
 ShowReadingTime: false

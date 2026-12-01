@@ -1,6 +1,9 @@
 ---
 title: "Observability Made Painless: Go, OTel & LGTM Stack"
 date: 2025-07-15
+tags:
+  - go
+  - monitoring
 conference: "GopherCon UK"
 ShowToc: false
 ShowReadingTime: false

@@ -3,7 +3,6 @@ title: "How to Use Env Variables With Viper Config Library in Go"
 date: 2024-05-19
 tags:
   - viper
-  - config
   - go
   - optinix
 series:

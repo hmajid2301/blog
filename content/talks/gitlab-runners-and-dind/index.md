@@ -1,6 +1,10 @@
 ---
 title: "GitLab Runners: Docker-in-Docker Explained"
 date: 2023-11-15
+tags:
+  - gitlab
+  - ci-cd
+  - docker
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false

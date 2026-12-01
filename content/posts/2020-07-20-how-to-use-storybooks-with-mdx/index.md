@@ -6,7 +6,7 @@ series:
 tags:
   - gatsby
   - storybook
-  - mdx
+  - markdown
 ---
 This article (sort of) continues on from my previous article
 [How to use Storybooks, Gatsby, Babel, Tailwind, Typescript together](/posts/2020-06-29-how-to-use-storybooks-gatsby-babel-tailwind-typescript-together/).

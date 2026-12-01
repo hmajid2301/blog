@@ -3,7 +3,7 @@ title: How to Add reveal-hugo to a Hugo Site
 date: 2024-05-26
 tags:
   - hugo
-  - revealjs
+  - speaking
 ---
 
 What we are trying to achieve is hosting RevealJS slides on our Hugo blog like

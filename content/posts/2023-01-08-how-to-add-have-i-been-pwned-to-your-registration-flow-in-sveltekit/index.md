@@ -3,7 +3,6 @@ title: How to add Have I Been Pwned to Your Registration Flow in SvelteKit
 date: 2023-01-08
 tags:
   - sveltekit
-  - ux
   - zod
 ---
 

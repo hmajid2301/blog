@@ -3,7 +3,7 @@ title: "TIL: How to Start Gnome Wayland Session From TTY"
 date: 2023-11-21
 tags:
   - gnome
-  - tty
+  - terminal
   - wayland
 series:
   - TIL

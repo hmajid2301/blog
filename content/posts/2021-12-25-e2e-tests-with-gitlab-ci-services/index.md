@@ -5,7 +5,6 @@ tags:
   - gitlab
   - ci-cd
   - testing
-  - e2e
 ---
 ## Background
 

@@ -3,7 +3,6 @@ title: How I Setup Tailwindcss LSP With Neovim & Nix (With DaisyUI)
 date: 2025-05-06
 tags:
   - tailwindcss
-  - lsp
   - neovim
   - nix
   - nixicle

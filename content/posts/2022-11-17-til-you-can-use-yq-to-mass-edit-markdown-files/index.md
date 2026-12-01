@@ -2,7 +2,7 @@
 title: "TIL: You can use Use `yq` to Mass Edit Markdown Files"
 date: 2022-11-17
 tags:
-  - frontmatter
+  - hugo
   - markdown
   - yq
 series:

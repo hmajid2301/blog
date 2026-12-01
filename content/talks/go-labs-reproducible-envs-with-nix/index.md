@@ -1,6 +1,9 @@
 ---
 title: "Using Nix to create reproducible Go development environments"
 date: 2024-11-13
+tags:
+  - go
+  - nix
 conference: "GoLab"
 ShowToc: false
 ShowReadingTime: false

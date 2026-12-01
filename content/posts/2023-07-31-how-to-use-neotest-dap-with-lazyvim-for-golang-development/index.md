@@ -3,7 +3,6 @@ title: How to Use Neotest Dap With Lazyvim for Golang Development
 date: 2023-07-31
 tags:
   - neovim
-  - lazyvim
   - go
   - testing
   - debugging

@@ -2,10 +2,9 @@
 title: How I Set up BTRFS and LUKS on NixOS Using Disko
 date: 2024-07-30
 tags:
-  - disko
+  - nixos
   - btrfs
   - luks
-  - nixos
 ---
 
 In this post, I will show you how you can declaratively partition our drives using Nix(OS).

@@ -5,7 +5,6 @@ tags:
   - gitlab
   - ci-cd
   - docker
-  - dind
 series:
   - TIL
 ---

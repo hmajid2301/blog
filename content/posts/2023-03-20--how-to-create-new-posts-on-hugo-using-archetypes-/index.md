@@ -3,7 +3,7 @@ title: How to Create New Posts on Hugo Using Archetypes
 date: 2023-03-20
 tags:
   - hugo
-  - automation
+  - ci-cd
 ---
 
 In this post, I will go over how you can use Hugo's archetypes to quickly create new posts.

@@ -2,7 +2,7 @@
 title: Theme your Expo/React Native App with Redux and React Navigation
 date: 2018-12-23
 tags:
-  - redux
+  - react
   - react-native
   - react-navigation
   - expo

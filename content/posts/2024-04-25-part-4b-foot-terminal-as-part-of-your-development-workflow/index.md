@@ -2,7 +2,6 @@
 title: Part 4b Foot Terminal as Part of Your Development Workflow
 date: 2024-04-25
 tags:
-  - foot
   - terminal
 series:
   - Setup Your Development Workflow

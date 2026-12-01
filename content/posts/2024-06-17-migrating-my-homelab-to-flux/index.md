@@ -4,7 +4,7 @@ date: 2024-06-17
 tags:
   - homelab
   - flux
-  - kubernetes
+  - k3s
 series:
   - My Home Lab
 ---

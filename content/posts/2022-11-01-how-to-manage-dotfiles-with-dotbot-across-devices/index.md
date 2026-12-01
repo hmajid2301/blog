@@ -4,7 +4,6 @@ date: 2022-11-01
 series:
   - Dotfiles management with Dotbot
 tags:
-  - dot
   - dotfiles
   - git
 ---

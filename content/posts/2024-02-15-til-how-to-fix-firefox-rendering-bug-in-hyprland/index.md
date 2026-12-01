@@ -4,7 +4,6 @@ date: 2024-02-15
 tags:
   - hyprland
   - firefox
-  - bug
 series:
   - TIL
 ---

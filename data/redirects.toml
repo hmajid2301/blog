@@ -86,3 +86,239 @@ new = "/tags/ci-cd/index.xml"
 [[paths]]
 old = "/tags/nvim/index.xml"
 new = "/tags/neovim/index.xml"
+
+[[paths]]
+old = "/tags/authentik/index.xml"
+new = "/tags/auth/index.xml"
+
+[[paths]]
+old = "/tags/authorization/index.xml"
+new = "/tags/auth/index.xml"
+
+[[paths]]
+old = "/tags/automated/index.xml"
+new = "/tags/ci-cd/index.xml"
+
+[[paths]]
+old = "/tags/automation/index.xml"
+new = "/tags/ci-cd/index.xml"
+
+[[paths]]
+old = "/tags/babel/index.xml"
+new = "/tags/javascript/index.xml"
+
+[[paths]]
+old = "/tags/conference/index.xml"
+new = "/tags/speaking/index.xml"
+
+[[paths]]
+old = "/tags/devenv/index.xml"
+new = "/tags/nix/index.xml"
+
+[[paths]]
+old = "/tags/devshells/index.xml"
+new = "/tags/nix/index.xml"
+
+[[paths]]
+old = "/tags/dind/index.xml"
+new = "/tags/docker/index.xml"
+
+[[paths]]
+old = "/tags/disko/index.xml"
+new = "/tags/nixos/index.xml"
+
+[[paths]]
+old = "/tags/dns/index.xml"
+new = "/tags/networking/index.xml"
+
+[[paths]]
+old = "/tags/e2e/index.xml"
+new = "/tags/testing/index.xml"
+
+[[paths]]
+old = "/tags/flannel/index.xml"
+new = "/tags/k3s/index.xml"
+
+[[paths]]
+old = "/tags/fly.io/index.xml"
+new = "/tags/ci-cd/index.xml"
+
+[[paths]]
+old = "/tags/foot/index.xml"
+new = "/tags/terminal/index.xml"
+
+[[paths]]
+old = "/tags/frontmatter/index.xml"
+new = "/tags/hugo/index.xml"
+
+[[paths]]
+old = "/tags/impermanence/index.xml"
+new = "/tags/nixos/index.xml"
+
+[[paths]]
+old = "/tags/iso/index.xml"
+new = "/tags/nixos/index.xml"
+
+[[paths]]
+old = "/tags/kitty/index.xml"
+new = "/tags/terminal/index.xml"
+
+[[paths]]
+old = "/tags/kubernetes/index.xml"
+new = "/tags/k3s/index.xml"
+
+[[paths]]
+old = "/tags/lanzaboote/index.xml"
+new = "/tags/nixos/index.xml"
+
+[[paths]]
+old = "/tags/lazyvim/index.xml"
+new = "/tags/neovim/index.xml"
+
+[[paths]]
+old = "/tags/lsp/index.xml"
+new = "/tags/neovim/index.xml"
+
+[[paths]]
+old = "/tags/mdx/index.xml"
+new = "/tags/markdown/index.xml"
+
+[[paths]]
+old = "/tags/multiplexer/index.xml"
+new = "/tags/tmux/index.xml"
+
+[[paths]]
+old = "/tags/neotest/index.xml"
+new = "/tags/neovim/index.xml"
+
+[[paths]]
+old = "/tags/nh/index.xml"
+new = "/tags/nix/index.xml"
+
+[[paths]]
+old = "/tags/nixgl/index.xml"
+new = "/tags/nix/index.xml"
+
+[[paths]]
+old = "/tags/nixlang/index.xml"
+new = "/tags/nix/index.xml"
+
+[[paths]]
+old = "/tags/nur/index.xml"
+new = "/tags/nix/index.xml"
+
+[[paths]]
+old = "/tags/oauth/index.xml"
+new = "/tags/auth/index.xml"
+
+[[paths]]
+old = "/tags/pocketid/index.xml"
+new = "/tags/auth/index.xml"
+
+[[paths]]
+old = "/tags/podman/index.xml"
+new = "/tags/docker/index.xml"
+
+[[paths]]
+old = "/tags/proxy/index.xml"
+new = "/tags/networking/index.xml"
+
+[[paths]]
+old = "/tags/proxychains/index.xml"
+new = "/tags/networking/index.xml"
+
+[[paths]]
+old = "/tags/react-context/index.xml"
+new = "/tags/react/index.xml"
+
+[[paths]]
+old = "/tags/redux/index.xml"
+new = "/tags/react/index.xml"
+
+[[paths]]
+old = "/tags/revealjs/index.xml"
+new = "/tags/speaking/index.xml"
+
+[[paths]]
+old = "/tags/secure-boot/index.xml"
+new = "/tags/nixos/index.xml"
+
+[[paths]]
+old = "/tags/snowfall/index.xml"
+new = "/tags/nix/index.xml"
+
+[[paths]]
+old = "/tags/socks/index.xml"
+new = "/tags/networking/index.xml"
+
+[[paths]]
+old = "/tags/stylix/index.xml"
+new = "/tags/nixos/index.xml"
+
+[[paths]]
+old = "/tags/tailwind/index.xml"
+new = "/tags/tailwindcss/index.xml"
+
+[[paths]]
+old = "/tags/test/index.xml"
+new = "/tags/testing/index.xml"
+
+[[paths]]
+old = "/tags/tinyauth/index.xml"
+new = "/tags/auth/index.xml"
+
+[[paths]]
+old = "/tags/tty/index.xml"
+new = "/tags/terminal/index.xml"
+
+[[paths]]
+old = "/tags/vitest/index.xml"
+new = "/tags/testing/index.xml"
+
+[[paths]]
+old = "/tags/wezterm/index.xml"
+new = "/tags/terminal/index.xml"
+
+[[paths]]
+old = "/tags/setup/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/config/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/structure/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/code-organisation/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/dot/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/env/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/bug/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/ux/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/devex/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/performance/index.xml"
+new = "/index.xml"
+
+[[paths]]
+old = "/tags/generators/index.xml"
+new = "/index.xml"

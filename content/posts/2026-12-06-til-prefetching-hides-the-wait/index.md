@@ -4,7 +4,6 @@ date: "2026-12-06"
 canonicalURL: https://haseebmajid.dev/posts/2026-12-06-til-prefetching-hides-the-wait
 tags:
   - go
-  - performance
 series:
   - TIL
   - Learning Notes

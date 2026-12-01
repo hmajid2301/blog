@@ -2,7 +2,6 @@
 title: "Part 4: Wezterm Terminal as Part of Your Development Workflow"
 date: 2024-01-05
 tags:
-  - wezterm
   - terminal
 series:
   - Setup Your Development Workflow

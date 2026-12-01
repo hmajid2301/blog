@@ -3,7 +3,7 @@ title: "Part 7: Zellij as Part of Your Development Workflow"
 date: 2024-12-18
 tags:
   - zellij
-  - multiplexer
+  - tmux
 series:
   - Setup Your Development Workflow
 ---

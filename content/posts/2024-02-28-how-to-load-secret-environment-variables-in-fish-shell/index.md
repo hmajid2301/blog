@@ -3,7 +3,6 @@ title: How to Load Secret Environment Variables in Fish Shell
 date: 2024-02-28
 tags:
   - fish
-  - env
 ---
 
 Often you want to load environment variables that are secrets, and you don't want them in your shell history.

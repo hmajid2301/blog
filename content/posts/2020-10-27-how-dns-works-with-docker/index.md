@@ -4,7 +4,6 @@ date: 2020-10-27
 tags:
   - docker
   - networking
-  - dns
 ---
 In this article, we will briefly go over what DNS (domain name system) is and explain how it is used in conjunction
 with Docker 🐳.

@@ -2,7 +2,7 @@
 title: "TIL: How to Fix Did No Resolve Alias Errors in Podman"
 date: 2024-06-15
 tags:
-  - podman
+  - docker
   - linux
 series:
   - TIL

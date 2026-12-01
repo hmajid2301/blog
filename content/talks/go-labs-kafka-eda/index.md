@@ -1,6 +1,9 @@
 ---
 title: "Building Resilient Event-Driven Architectures (EDA) with Go and Kafka"
 date: 2026-11-03
+tags:
+  - go
+  - kafka
 conference: "GoLab"
 ShowToc: false
 ShowReadingTime: false

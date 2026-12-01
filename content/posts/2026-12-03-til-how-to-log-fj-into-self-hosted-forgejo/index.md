@@ -4,7 +4,7 @@ date: "2026-12-03"
 canonicalURL: https://haseebmajid.dev/posts/2026-12-03-til-how-to-log-fj-into-self-hosted-forgejo
 tags:
   - forgejo
-  - oauth
+  - auth
 series:
   - TIL
 ---

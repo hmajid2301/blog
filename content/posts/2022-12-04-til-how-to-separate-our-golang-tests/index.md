@@ -3,7 +3,7 @@ title: "TIL: How to Separate our Golang Tests"
 date: 2022-12-04
 tags:
   - go
-  - test
+  - testing
   - vscode
 series:
   - TIL

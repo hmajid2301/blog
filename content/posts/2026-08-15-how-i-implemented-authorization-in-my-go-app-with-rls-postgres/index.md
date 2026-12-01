@@ -3,7 +3,7 @@ title: How I Implemented Authorization in My Go App With RLS (Postgres)
 date: "2026-08-15"
 tags:
   - go
-  - authorization
+  - auth
   - rls
   - postgres
   - pgx

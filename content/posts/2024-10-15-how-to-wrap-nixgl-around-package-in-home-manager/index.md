@@ -2,7 +2,6 @@
 title: How to Wrap NixGL Around Package in Home Manager
 date: 2024-10-15
 tags:
-  - nixgl
   - nix
   - nixicle
 ---

@@ -3,8 +3,6 @@ title: How to Use Cachix Devenv to Setup Developer Environments
 date: 2023-08-26
 tags:
   - nix
-  - devenv
-  - devex
 ---
 
 In this post, I will go over how you can use Cachix's [devenv](https://devenv.sh/) tool to help create/set up consistent

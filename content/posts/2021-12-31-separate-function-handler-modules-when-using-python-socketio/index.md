@@ -5,7 +5,6 @@ tags:
   - socketsio
   - websockets
   - fastapi
-  - code-organisation
 date: 2021-12-31
 ---
 

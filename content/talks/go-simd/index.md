@@ -1,6 +1,9 @@
 ---
 title: "The Fast and the Floatiest: SIMD in Go 1.27"
 date: 2026-11-17
+tags:
+  - go
+  - simd
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false

@@ -2,7 +2,6 @@
 title: TIL - How to Change Emojis in nh
 date: "2025-08-10"
 tags:
-  - nh
   - nix
   - emoji
 series:

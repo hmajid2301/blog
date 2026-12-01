@@ -1,6 +1,9 @@
 ---
 title: "What I learnt building a web app with Go and HTMX"
 date: 2025-10-06
+tags:
+  - go
+  - htmx
 conference: "GoLab"
 ShowToc: false
 ShowReadingTime: false

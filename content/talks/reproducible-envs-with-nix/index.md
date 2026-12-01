@@ -1,6 +1,8 @@
 ---
 title: "Reproducible & Ephemeral Development Environments with Nix"
 date: 2024-04-25
+tags:
+  - nix
 conference: "Conf42 Golang"
 ShowToc: false
 ShowReadingTime: false

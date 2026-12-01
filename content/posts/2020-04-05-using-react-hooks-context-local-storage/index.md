@@ -4,7 +4,6 @@ date: 2020-04-05
 tags:
   - react
   - react-hooks
-  - react-context
 ---
 In this article, I will show how you can use React Context with React Hooks to store global state across a React app,
 then store that state in local storage. This can be used for example to store light vs dark theme, then whenever the

@@ -1,6 +1,9 @@
 ---
 title: "From Python to Go: Concurrency Without the Surprises"
 date: 2026-11-02
+tags:
+  - go
+  - python
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false

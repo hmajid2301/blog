@@ -1,6 +1,9 @@
 ---
 title: "Using Nix to create reproducible Go development environments"
 date: 2024-11-20
+tags:
+  - go
+  - nix
 conference: "London Gophers"
 ShowToc: false
 ShowReadingTime: false

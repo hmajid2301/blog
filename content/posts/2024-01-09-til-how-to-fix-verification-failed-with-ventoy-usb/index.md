@@ -3,7 +3,7 @@ title: "TIL: How to Fix `Verification Failed` With Ventoy USB"
 date: 2024-01-09
 tags:
   - ventoy
-  - secure-boot
+  - nixos
 series:
   - TIL
 ---
