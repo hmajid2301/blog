@@ -150,3 +150,13 @@ html[data-design] .logo-switches button#mode-toggle {
 html[data-design] .logo-switches button#mode-toggle:hover {
   background: color-mix(in srgb, var(--lab-accent) 8%, transparent);
 }
+
+@media (max-width: 480px) {
+  html[data-design] .nav { flex-wrap: wrap; row-gap: 8px; padding-block: 10px; }
+  html[data-design] .logo .logo-name { display: inline; font-size: 18px; }
+  html[data-design] .logo a { gap: 8px; }
+  html[data-design] .nav-end { display: contents; }
+  html[data-design] .logo-switches { order: 1; margin-inline-start: auto; }
+  html[data-design] #menu { order: 2; flex: 1 0 100%; justify-content: space-between; overflow: visible; }
+  html[data-design] #menu a { padding: 6px 12px; }
+}
