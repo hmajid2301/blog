@@ -191,6 +191,8 @@
     "flyctl",
     "banterbus",
     "optinix",
-    "Opti"
+    "Opti",
+    "nosniff",
+    "geolocation"
   ]
 }

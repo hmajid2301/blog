@@ -10,6 +10,20 @@ compression-static = true
 health = true
 
 [[advanced.headers]]
+source = "/**"
+[advanced.headers.headers]
+Strict-Transport-Security = "max-age=63072000; includeSubDomains"
+X-Content-Type-Options = "nosniff"
+Referrer-Policy = "strict-origin-when-cross-origin"
+Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+Content-Security-Policy = "frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+
+[[advanced.headers]]
+source = "/{,**/}{*.html,}"
+[advanced.headers.headers]
+Cache-Control = "public, max-age=300"
+
+[[advanced.headers]]
 source = "/preview/**"
 [advanced.headers.headers]
 X-Robots-Tag = "noindex, nofollow"
