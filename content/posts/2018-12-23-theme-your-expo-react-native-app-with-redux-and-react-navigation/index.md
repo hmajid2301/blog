@@ -21,7 +21,7 @@ This article is written in British English however, the code is written using Am
 ## React Navigation
 
 Is a library that helps you simplify app navigation.
-The main reason for using this library is because it's written purely in JavaScript so no native code (Swift/Android) is required to make it work. Also, it's the [recommended navigation library](https://docs.expo.io/versions/latest/guides/routing-and-navigation) for Expo.
+The main reason for using this library is because it's written purely in JavaScript so no native code (Swift/Android) is required to make it work. This example uses [React Navigation](https://reactnavigation.org/docs/getting-started/) directly.
 
 ## Redux
 
@@ -369,7 +369,7 @@ Here is an example of the app running, as you can see there are two ways we can 
 could use the button click, or change tabs.
 
 _Extra Task_: If you want some practice, currently this won't detect a swipe action to change tabs
-look at how you can do this. An example of it working can be found [here](https://gitlab.com/hmajid2301/stegappasaurus/blob/development/src/screens/Decoding.js).
+look at how you can do this. The original `Decoding.js` example is no longer available at its published URL.
 
 ## Appendix
 

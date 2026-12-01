@@ -29,7 +29,7 @@ There are a few networking options we can choose from when setting up a VM.
 ## Prerequisites
 
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads) Installed on the host machine
-- An [Expo](https://docs.expo.io/versions/latest/workflow/create-react-native-app) app in the (Ubuntu) development VM
+- An [Expo app](https://docs.expo.dev/get-started/create-a-project/) in the Ubuntu development VM. This links to the current setup guide; the example below uses an older Expo workflow.
 - [Genymotion](https://www.genymotion.com/desktop/) Installed and setup on the host machine
 
 ## VirtualBox

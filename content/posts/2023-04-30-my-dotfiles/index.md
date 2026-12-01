@@ -103,9 +103,7 @@ the base config and adds a few plugins on top.
 Some of the nvim setup was heavily inspired by this [repo](https://github.com/colevoss/neovoss).
 Including the status bar.
 
-Check out this cool place for tracking my neovim setup:
-
-- <https://dotfyle.com/hmajid2301/dotfiles-nvim>
+I used Dotfyle to track this Neovim setup. The original profile URL is no longer available.
 
 ## Appendix
 

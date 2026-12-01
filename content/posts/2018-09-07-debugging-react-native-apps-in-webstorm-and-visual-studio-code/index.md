@@ -26,7 +26,7 @@ I was able to get my debugger running.
 ## Prerequisite
 
 - Have an [Expo](https://expo.io/learn) app
-- Turn on "Debug JS Remotely" on your android device, as shown in Figure 1. In Genymotion you can open the "Developer Menu" menu by pressing CTRL + M. More information [here](http://facebook.github.io/react-native/docs/debugging)
+- Turn on "Debug JS Remotely" on your android device, as shown in Figure 1. In Genymotion you can open the "Developer Menu" menu by pressing CTRL + M. This describes the old remote debugging workflow; see the [current React Native debugging guide](https://reactnative.dev/docs/debugging) for newer versions.
 - Connect to your Android device using ADB
 
 `adb connect 192.168.101.1 # Replace with your Device IP`

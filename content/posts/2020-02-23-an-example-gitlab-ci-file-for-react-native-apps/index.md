@@ -43,7 +43,7 @@ to be successfully running (green ticks) before this can happen, however.
 ### Gitlab CI
 
 [Gitlab CI](https://docs.gitlab.com/ee/ci/), is defined as a YAML file. In the file, we define "jobs" which can do various
-different task. You can read more [here](https://docs.gitlab.com/ee/user/project/pages/getting_started_part_four.html).
+different task. You can read more [here](https://docs.gitlab.com/ci/jobs/).
 Full [reference docs here](https://docs.gitlab.com/ci/yaml/), which details all the different parameters we
 can use. To use Gitlab CI within our projects is very straight forward, create a new file `.gitlab-ci.yml` in our project
 root and then define our jobs (we will see this a bit later in the article).
@@ -296,7 +296,7 @@ tagged one of our commits for release i.e. `release/1.0.0`. This will only be do
 We are also using another docker image which has Android and various our dependencies need for our React Native app.
 
 I won't do a massive deep dive into this job because I've already written an article about it
-[here](https://dev.to/hmajid2301/auto-publish-react-native-app-to-android-play-store-using-gitlab-ci-44mc).
+[here](/posts/2019-10-09-auto-publish-react-native-app-to-android-play-store-using-gitlab-ci/).
 But essentially what happens is we have various variables defined in our project in Gitlab such as our Keystore stored
 in base64 and the Keystore setting such as the username and password.
 To use the tool to auto-publish our app I need to have a `play-store.json` file and because my app uses react-native-firebase`I need a`google-services.json` file.
@@ -478,4 +478,4 @@ your React Native projects.
 ## Appendix
 
 - [Example Project](https://gitlab.com/hmajid2301/stegappasaurus)
-- [Cover image](https://about.gitlab.com/images/ci/ci-cd-test-deploy-illustration_2x.png)
+- Cover illustration: GitLab (original image URL no longer available).

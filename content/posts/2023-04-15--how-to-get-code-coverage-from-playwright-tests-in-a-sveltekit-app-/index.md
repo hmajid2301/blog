@@ -184,7 +184,7 @@ That's it! Hopefully, this post has helped you set up retrieving code coverage f
 ## Appendix
 
 - [Example source code](https://gitlab.com/hmajid2301/blog/-/tree/main/content/posts/2023-04-15--how-to-get-code-coverage-from-playwright-tests-in-a-sveltekit-app-/example)
-- [Playwright Discussion](https://github.com/microsoft/playwright/discussions/20841)
+- Playwright discussion #20841 (original URL no longer available).
 - [Inspired By this repo](https://github.com/stevez/playwright-test-coverage/tree/integrate-vite-plugin-istanbul)
 
 [^1]: Taken from this repo, https://github.com/mxschmitt/playwright-test-coverage

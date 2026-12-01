@@ -162,9 +162,9 @@ module.exports = ({ config }) => {
 
 Let's install the extra add-ons we will use with storybooks:
 
-- [a11y](https://github.com/storybookjs/storybook/tree/next/addons/a11y): Will list any accessibility issues with your component
-- [controls](https://github.com/storybookjs/storybook/tree/next/addons/controls): Is the new version of the addon-knobs and will let you control the props you pass in
-- [viewport](https://github.com/storybookjs/storybook/tree/next/addons/viewport): Allows you to test how your component looks, with different viewports like iPhone, 13" etc
+- [a11y](https://storybook.js.org/docs/writing-tests/accessibility-testing): Will list any accessibility issues with your component
+- [controls](https://storybook.js.org/docs/essentials/controls): Is the new version of the addon-knobs and will let you control the props you pass in
+- [viewport](https://storybook.js.org/docs/essentials/viewport): Allows you to test how your component looks, with different viewports like iPhone, 13" etc
 
 ```bash
 yarn add --dev @storybook/addon-a11y@6.0.0-beta.20 @storybook/addon-controls@6.0.0-beta.15 \
@@ -241,7 +241,7 @@ addDecorator(withA11y);
 ```
 
 The following snippet allows Storybook to show the default list of viewports. You can customise this list by following
-[this README here](https://github.com/storybookjs/storybook/tree/next/addons/viewport).
+[the Viewport documentation](https://storybook.js.org/docs/essentials/viewport).
 
 ```js
 viewport: {

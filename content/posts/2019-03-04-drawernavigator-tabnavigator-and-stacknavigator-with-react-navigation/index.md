@@ -24,7 +24,7 @@ Stack Navigator with two pages Main (purple) and Secondary (yellow).
 Is a library that helps you simplify app navigation.
 The main reason for using this library is because it's written purely in JavaScript so no native code (Swift/Android)
 is required to make it work. Also, it's the
-[recommended navigation library](https://docs.expo.io/versions/latest/guides/routing-and-navigation) for Expo.
+[navigation library used in this Expo example](https://reactnavigation.org/docs/getting-started/).
 
 ## Structure
 

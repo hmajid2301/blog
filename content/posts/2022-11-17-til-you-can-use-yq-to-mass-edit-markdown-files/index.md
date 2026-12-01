@@ -65,6 +65,6 @@ That's it, we just added a cover image to the frontmatter in all of our posts ðŸ
 
 ## Appendix
 
-- [Inspiration for this post](https://roneo.org/en/hugo-edit-yaml-files-from-the-cli-with-yq/)
+- Inspiration: Roneoâ€™s article on editing Hugo YAML with `yq` (original URL no longer available).
 - [yq](https://github.com/mikefarah/yq)
 - [fd](https://github.com/sharkdp/fd)

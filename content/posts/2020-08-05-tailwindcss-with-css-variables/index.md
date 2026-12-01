@@ -132,7 +132,7 @@ This can be easily extended to add a dark/light mode. Add the following to the `
 ```
 
 We can use a theme context to get the current theme I've written about
-[here](https://dev.to/hmajid2301/react-hooks-context-local-storage-3job). We get the current theme then use that to determine which class
+[here](/posts/2020-04-05-using-react-hooks-context-local-storage/). We get the current theme then use that to determine which class
 to set. This will then change value of the variables. If the theme changes, the variable values will change dark -> light or
 light -> dark etc.
 

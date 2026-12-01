@@ -62,7 +62,7 @@ Let's briefly go over the various config files used in this project.
 
 - `app.json`: Used by React Native contains the name of your app.
 - `.buckconfig`: Used to speed up builds plus more.
-- `babel.config.js`: The config used by Babel, which transpile our code into compliant ES5, so we can use all the newest and greatest features from JavaScript. I think one of the best babel plugins you can use is the babel-module-resolver so we have cleaner imports more info [here](https://dev.to/hmajid2301/better-imports-with-typescript-aliases-babel-and-tspath-40ne).
+- `babel.config.js`: The config used by Babel, which transpile our code into compliant ES5, so we can use all the newest and greatest features from JavaScript. I think one of the best babel plugins you can use is the babel-module-resolver so we have cleaner imports more info [here](/posts/2019-12-01-better-imports-with-typescript-aliases-babel-and-tspath/).
 - `doczrc.js`: The config is used by Docz, which is used to create a website from Markdown files, the config is used to set the theme and the order of the sidebar.
 - `.eslintrc.js`: I use eslint as my linter of choice. This is the config used to set up all the various options. Including relevant config to use with Typescript and Prettier.
 - `gatsby-node.js`: Docz uses Gatsby "behind the scenes", you only need this file if you intend to use Docz.

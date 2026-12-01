@@ -416,9 +416,9 @@ const App = () => (
 ```
 
 Then in the `makeRequest()` function we use
-[react-native-firebase](https://invertase.io/oss/react-native-firebase/) for the authentication (optional)
+[react-native-firebase](https://rnfirebase.io/) for the authentication (optional)
 if you set up the authentication middleware in the firebase functions. You can use the
-[following tutorial](https://invertase.io/oss/react-native-firebase/quick-start/existing-project) to get
+[following tutorial](https://rnfirebase.io/#installation) to get
 started with the library.
 The following allows any user of our app to get a token we can send with our HTTP request.
 
