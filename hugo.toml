@@ -80,6 +80,12 @@ series = "series"
 [menu]
 
 [[menu.main]]
+identifier = "start-here"
+name = "Start here"
+url = "/start-here/"
+weight = 5
+
+[[menu.main]]
 identifier = "posts"
 name = "Posts"
 url = "/posts/"

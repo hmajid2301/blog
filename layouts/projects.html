@@ -6,7 +6,10 @@
 
   <div class="lab-project-grid">
     {{- range hugo.Data.projects }}
-      {{- $primary := cond (ne .site "") .site .repo }}
+      {{- $primary := .site | default .repo }}
+      {{- with .companion }}
+        {{- $primary = relref $ . }}
+      {{- end }}
       <article class="lab-project-card lab-card">
         <header class="lab-project-head">
           <h2>{{ with $primary }}<a class="lab-card-link" href="{{ . }}">{{ end }}{{ .name }}{{ with $primary }}</a>{{ end }}</h2>

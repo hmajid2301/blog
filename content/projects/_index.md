@@ -6,5 +6,5 @@ hideMeta = true
 showtoc = false
 +++
 
-Side projects, in rough order of how much of my spare time they take. Each one links
-to the posts I have written about it.
+Side projects, in rough order of how much of my spare time they take. For some of them,
+I’ve put together a short guide to the project, the posts, and the source.

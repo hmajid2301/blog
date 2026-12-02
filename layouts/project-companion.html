@@ -1,0 +1,21 @@
+{{- define "main" }}
+  {{- $project := index (where hugo.Data.projects "companion" .Path) 0 }}
+  <article class="lab-guide lab-companion">
+    <header class="page-header">
+      <p class="lab-guide-label"><a href="{{ relref . "/projects" }}">Projects</a> / <span class="lab-project-status" data-status="{{ $project.status }}">{{ $project.status }}</span></p>
+      <h1>{{ .Title }}</h1>
+      <p class="post-description">{{ .Description }}</p>
+      <ul class="lab-project-stack" aria-label="Technology stack">
+        {{- range $project.stack }}<li>{{ . }}</li>{{ end }}
+      </ul>
+    </header>
+    <div class="post-content">{{ .Content }}</div>
+    <ul class="lab-companion-steps" aria-label="Project resources">
+      {{- range .Params.resources }}
+      <li><strong class="lab-guide-label">{{ .kind }}</strong><div><a href="{{ relref $ .page }}">{{ .title }}</a><p>{{ .description }}</p></div></li>
+      {{- end }}
+      <li><strong class="lab-guide-label">Explore</strong><div><a href="{{ $project.repo }}">Browse the {{ .Title }} source</a>{{ with $project.site }} · <a href="{{ . }}">Project site</a>{{ end }}</div></li>
+    </ul>
+    <p class="lab-guide-foot"><a href="{{ relref . "/projects" }}">← Back to Projects</a></p>
+  </article>
+{{- end }}

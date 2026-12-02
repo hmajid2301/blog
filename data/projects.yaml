@@ -1,5 +1,16 @@
 # Projects shown on /projects/. Edit this file, not the template.
 # status: active | paused | archived — rendered as text, never colour alone.
+- name: ssh.haseebmajid.dev
+  description: A terminal-native version of my blog and CV, readable over SSH.
+  status: active
+  stack:
+    - Go
+    - SSH
+    - Hugo
+  site: ""
+  repo: https://forgejo.haseebmajid.dev/hmajid2301/ssh.haseebmajid.dev
+  companion: /projects/ssh
+
 - name: Nixicle
   description: NixOS and Home Manager config for my machines.
   status: active
@@ -9,6 +20,28 @@
   site: ""
   repo: https://forgejo.haseebmajid.dev/hmajid2301/nixicle
   tag: nixicle
+  companion: /projects/nixicle
+
+- name: LettuceGo
+  description: Gardening app, and the subject of my row-level-security and authorization write-ups.
+  status: active
+  stack:
+    - Go
+    - Postgres
+    - HTMX
+  site: ""
+  repo: https://forgejo.haseebmajid.dev/hmajid2301/lettucego
+  tag: lettucego
+  companion: /projects/lettucego
+
+- name: OptiNix
+  description: CLI tool written in Go for searching options in Nix.
+  status: paused
+  stack:
+    - Go
+  site: ""
+  repo: https://forgejo.haseebmajid.dev/hmajid2301/optinix
+  tag: optinix
 
 - name: Banter Bus
   description: Browser multiplayer card game, built with HTMX, Go and Postgres and deployed on k3s.
@@ -21,23 +54,4 @@
   site: https://banterbus.games
   repo: https://forgejo.haseebmajid.dev/hmajid2301/banterbus
   tag: banterbus
-
-- name: LettuceGo
-  description: Gardening app, and the subject of my row-level-security and authorization write-ups.
-  status: active
-  stack:
-    - Go
-    - Postgres
-    - HTMX
-  site: ""
-  repo: https://forgejo.haseebmajid.dev/hmajid2301/lettucego
-  tag: lettucego
-
-- name: OptiNix
-  description: CLI tool written in Go for searching options in Nix.
-  status: paused
-  stack:
-    - Go
-  site: ""
-  repo: https://forgejo.haseebmajid.dev/hmajid2301/optinix
-  tag: optinix
+  companion: /projects/banter-bus

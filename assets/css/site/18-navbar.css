@@ -158,5 +158,5 @@ html[data-design] .logo-switches button#mode-toggle:hover {
   html[data-design] .nav-end { display: contents; }
   html[data-design] .logo-switches { order: 1; margin-inline-start: auto; }
   html[data-design] #menu { order: 2; flex: 1 0 100%; justify-content: space-between; overflow: visible; }
-  html[data-design] #menu a { padding: 6px 12px; }
+  html[data-design] #menu a { padding: 6px 8px; }
 }

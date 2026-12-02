@@ -1,0 +1,23 @@
+{{- define "main" }}
+  <div class="lab-guide">
+    <header class="page-header">
+      <p class="lab-guide-label">// a guide to the blog</p>
+      <h1>{{ .Title }}</h1>
+      <p class="post-description">{{ .Description }}</p>
+    </header>
+    <div class="lab-guide-trails">
+      {{- range .Params.trails }}
+      <section class="lab-card lab-guide-trail">
+        <h2>{{ .title }}</h2>
+        <p>{{ .description }}</p>
+        <ul>
+          {{- range .links }}
+          <li><a href="{{ relref $ .page }}">{{ .title }}</a></li>
+          {{- end }}
+        </ul>
+      </section>
+      {{- end }}
+    </div>
+    <div class="lab-guide-foot">{{ .Content }}</div>
+  </div>
+{{- end }}
