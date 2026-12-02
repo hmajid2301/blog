@@ -15,6 +15,20 @@ How my use of Docker grew from running a local application to supporting a
 reproducible development and CI workflow. Using a FastAPI service and Postgres,
 I work through building images and introducing multistage builds.
 
+## Takeaways
+
+- Use Compose to bring up the FastAPI app and Postgres together, then run tests in the same environment instead of
+  asking each developer to install a matching database and Python toolchain.
+- Split the Dockerfile into development and production stages. They can share a base without shipping test tools in
+  the production image.
+
+## Further reading
+
+- [Running Python tests with Compose in GitLab CI](/posts/2020-06-22-how-to-use-gitlab-ci-pytest-and-docker-compose-together/)
+  shows how to carry that local setup into a CI job.
+
+## Resources
+
 - [Abstract](https://ep2022.europython.eu/session/my-journey-using-docker-as-a-development-tool)
 - [Related Code](https://gitlab.com/hmajid2301/talks/-/tree/main/docker-as-a-dev-tool/example)
 - [Slides](https://slides.haseebmajid.dev/my-journey-using-docker-as-a-developer-tool/2022-07-13-europython/)

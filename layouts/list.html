@@ -1,14 +1,14 @@
 {{- define "main" }}
-  {{- $pages := where .Pages "Params.hidden" "!=" true }}
+  {{- $paginator := partial "list-paginator.html" . }}
   {{- $tilLinks := slice }}
   {{- if eq .Section "posts" }}
     {{- range partial "til-pages.html" . }}{{ $tilLinks = $tilLinks | append .RelPermalink }}{{ end }}
   {{- end }}
   {{- $isTerm := eq .Kind "term" }}
-  {{- if .Params.trail }}{{ $pages = $pages.ByDate }}{{ end }}
+  {{- $count := $paginator.TotalNumberOfElements }}
   <header class="page-header">
     <h1>{{ if eq .Data.Singular "tag" }}#{{ .Title | lower }}{{ else }}{{ .Title }}{{ end }}
-      {{- if or $isTerm (eq .Section "posts") }} <small>· {{ len $pages }} {{ cond (eq (len $pages) 1) (cond $isTerm "entry" "post") (cond $isTerm "entries" "posts") }}{{ with .OutputFormats.Get "rss" }} · <a class="tag-rss" href="{{ .RelPermalink }}">RSS ↗</a>{{ end }}</small>{{ end }}</h1>
+      {{- if or $isTerm (eq .Section "posts") }} <small>· {{ $count }} {{ cond (eq $count 1) (cond $isTerm "entry" "post") (cond $isTerm "entries" "posts") }}{{ with .OutputFormats.Get "rss" }} · <a class="tag-rss" href="{{ .RelPermalink }}">RSS ↗</a>{{ end }}</small>{{ end }}</h1>
     {{- with .Description }}<div class="post-description">{{ . | markdownify }}</div>{{ end }}
     {{- if not (or $isTerm (eq .Section "posts")) }}{{ partial "inline_links.html" . }}{{ end }}
   </header>
@@ -17,8 +17,6 @@
     {{- if not (.Param "disableAnchoredHeadings") }}{{ partial "anchored_headings.html" .Content }}{{ else }}{{ .Content }}{{ end }}
   </div>
   {{- end }}
-  {{- $paginator := "" }}
-  {{- if (.Param "paginate") }}{{ $paginator = .Paginate $pages (.Param "paginate") }}{{ else }}{{ $paginator = .Paginate $pages }}{{ end }}
   <div class="lab-entry-list">
     {{- range $paginator.Pages }}
     <article class="lab-home-entry lab-card">

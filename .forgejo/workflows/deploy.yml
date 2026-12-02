@@ -27,6 +27,8 @@ jobs:
           test -s public/sws.toml
           mkdir -p .fly && mv public/sws.toml .fly/sws.toml
       - if: forgejo.ref == 'refs/heads/main'
+        run: git rev-parse HEAD > public/version.txt
+      - if: forgejo.ref == 'refs/heads/main'
         run: >-
           nix develop -c find public -type f -regextype posix-extended
           -regex '.*\.(html|css|js|json|xml|svg|txt|map)'
@@ -35,3 +37,16 @@ jobs:
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
         run: nix develop -c flyctl deploy --remote-only --ha=false
+      - if: forgejo.ref == 'refs/heads/main'
+        run: |
+          expected=$(git rev-parse HEAD)
+          for attempt in {1..12}; do
+            if actual=$(curl -fsS --max-time 10 -H 'Cache-Control: no-cache' \
+              "https://haseebmajid.dev/version.txt?check=$expected-$attempt") && [ "$actual" = "$expected" ]; then
+              echo "Verified production revision $expected"
+              exit 0
+            fi
+            if [ "$attempt" -lt 12 ]; then sleep 5; fi
+          done
+          echo "Production did not report expected revision $expected" >&2
+          exit 1

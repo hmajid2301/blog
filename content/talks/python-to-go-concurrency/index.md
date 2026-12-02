@@ -22,5 +22,19 @@ mean, optional free-threaded CPython, goroutines, channels, synchronization, and
 how to avoid races, leaks, and deadlocks. No promise that Go is always faster—just
 a practical model for overlapping I/O safely.
 
+## Takeaways
+
+- Use a bounded worker pool when checking many URLs. The goal is to overlap waiting on I/O without starting more
+  requests than the service can handle.
+- Decide who closes each channel and give workers a way to stop when the request is cancelled. A deadline isn't much
+  use if a goroutine can still get stuck trying to send a result nobody is waiting for.
+
+## Further reading
+
+- [Go Concurrency Patterns: Pipelines and cancellation](https://go.dev/blog/pipelines) expands on how to stop work
+  when the next stage no longer needs the result.
+
+## Resources
+
 - [Slides](https://slides.haseebmajid.dev/python-to-go-concurrency/2026-11-02/)
 - [Example service](https://gitlab.com/hmajid2301/slides/-/tree/main/content/slides/python-to-go-concurrency/2026-11-02/examples)

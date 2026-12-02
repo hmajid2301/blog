@@ -21,5 +21,19 @@ Along the way: vector widths, runtime CPU dispatch, handling leftover elements,
 and when to reach for `archsimd`. Benchmarks show where SIMD helps—and why a
 faster loop does not always mean a faster request.
 
+## Takeaways
+
+- A vector loop handles several slice elements at once, but it still needs a plan for the last few elements when the
+  length isn't a multiple of the vector width.
+- Keep a scalar baseline. Compare it with the vector version at realistic input sizes, then measure the whole request
+  before deciding a faster loop is worth keeping.
+
+## Further reading
+
+- [The Go Performance trail](/series/go-performance/) puts SIMD alongside other ways to investigate where a Go
+  program spends its time.
+
+## Resources
+
 - [Slides](https://slides.haseebmajid.dev/go-simd/2026-11-17/)
 - [Example code](https://gitlab.com/hmajid2301/slides/-/tree/main/content/slides/go-simd/2026-11-17/examples)
