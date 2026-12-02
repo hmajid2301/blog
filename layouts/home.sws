@@ -28,17 +28,12 @@ source = "/preview/**"
 [advanced.headers.headers]
 X-Robots-Tag = "noindex, nofollow"
 
-[[advanced.redirects]]
-host = "www.haseebmajid.dev"
-source = "/{**}"
-destination = "https://haseebmajid.dev/$1"
-kind = 301
+[[advanced.headers]]
+source = "/version.txt"
+[advanced.headers.headers]
+Cache-Control = "no-store"
 
-[[advanced.redirects]]
-host = "talks.haseebmajid.dev"
-source = "/{**}"
-destination = "{{ $base }}/$1"
-kind = 301
+# Match legacy decks before either hostname catch-all.
 {{ range $r.decks }}
 {{- $old := .old }}
 {{- $new := printf "%s/%s/" $base .new }}
@@ -53,6 +48,17 @@ source = "/slides/{{ $old }}/{**}"
 destination = "{{ $new }}$1"
 kind = 301
 {{ end }}
+[[advanced.redirects]]
+host = "www.haseebmajid.dev"
+source = "/{**}"
+destination = "https://haseebmajid.dev/$1"
+kind = 301
+
+[[advanced.redirects]]
+host = "talks.haseebmajid.dev"
+source = "/{**}"
+destination = "{{ $base }}/$1"
+kind = 301
 {{- range slice "/slides" "/slides/" }}
 [[advanced.redirects]]
 source = "{{ . }}"

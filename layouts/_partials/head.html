@@ -24,7 +24,15 @@
 {{- $description := partialCached "description.html" . .RelPermalink }}
 <meta name="description" content="{{ $description }}">
 <meta name="author" content="{{ site.Params.author }}">
-<link rel="canonical" href="{{ if .Params.canonicalURL -}} {{ trim .Params.canonicalURL " " }} {{- else -}} {{ .Permalink }} {{- end }}">
+{{- $canonical := .Permalink }}
+{{- if .Params.canonicalURL }}
+  {{- $canonical = trim .Params.canonicalURL " " }}
+{{- else if or (and .IsSection (not .Layout)) (eq .Kind "term") }}
+  {{- /* Initialize pagination with the same collection the list will render. */}}
+  {{- $pager := partial "list-paginator.html" . }}
+  {{- if $pager.HasPrev }}{{ $canonical = $pager.URL | absURL }}{{ end }}
+{{- end }}
+<link rel="canonical" href="{{ $canonical }}">
 {{- /* Styles */}}
 {{- /* css/site/NN-*.css concatenate in name order; the number prefix is the cascade order. */}}
 {{- $stylesheet := resources.Match "css/site/*.css" | resources.Concat "assets/css/stylesheet.css" | minify | fingerprint }}

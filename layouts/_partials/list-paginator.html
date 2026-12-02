@@ -1,0 +1,9 @@
+{{- $pages := where .Pages "Params.hidden" "!=" true -}}
+{{- if .Params.trail }}{{ $pages = $pages.ByDate }}{{ end -}}
+{{- $paginator := "" -}}
+{{- with .Param "paginate" -}}
+  {{- $paginator = $.Paginate $pages . -}}
+{{- else -}}
+  {{- $paginator = .Paginate $pages -}}
+{{- end -}}
+{{- return $paginator -}}
