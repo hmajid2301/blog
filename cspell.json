@@ -193,6 +193,10 @@
     "optinix",
     "Opti",
     "nosniff",
-    "geolocation"
+    "geolocation",
+    "checktime",
+    "autoread",
+    "nvim",
+    "autocmd"
   ]
 }
