@@ -5,8 +5,6 @@ tags:
   - go
   - simd
 series:
-  - TIL
-  - Learning Notes
   - Learning About SIMD
   - Go Performance
 ---

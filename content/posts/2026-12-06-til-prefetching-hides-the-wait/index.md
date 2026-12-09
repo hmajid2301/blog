@@ -4,8 +4,6 @@ date: "2026-12-06"
 tags:
   - go
 series:
-  - TIL
-  - Learning Notes
   - Learning About Garbage Collection
   - Go Performance
 ---
