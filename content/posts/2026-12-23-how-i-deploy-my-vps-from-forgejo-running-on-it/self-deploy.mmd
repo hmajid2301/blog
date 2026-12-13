@@ -1,0 +1,10 @@
+sequenceDiagram
+  participant R as Forgejo runner (on VPS)
+  participant J as Deploy job container
+  participant V as VPS (systemd)
+  R->>J: start deploy job
+  J->>V: deploy-rs: activate new config
+  V->>R: stop forgejo + runner (unit changed)
+  R--xJ: context canceled, container removed
+  Note over J: never sends confirmation
+  V->>V: magic rollback, Forgejo left stopped
