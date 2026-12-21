@@ -213,6 +213,8 @@
     "Goroutinely",
     "gothreads",
     "mktemp",
-    "backgrounded"
+    "backgrounded",
+    "pname",
+    "ldflags"
   ]
 }
