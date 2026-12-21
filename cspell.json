@@ -205,6 +205,8 @@
     "luciole",
     "automerges",
     "mktemp",
-    "backgrounded"
+    "backgrounded",
+    "pname",
+    "ldflags"
   ]
 }
