@@ -8,6 +8,13 @@ tags:
   - fish
 ---
 
+{{< notice type="info" title="Update" >}}
+I've since replaced this with a much simpler approach. Atuin now has a `history list` command, so we
+don't need the Go tool reading its SQLite database, and a small fish function keeps the history in
+sync automatically. See
+[How I Auto-Sync My Atuin History to Fish History](/posts/2026-12-22-how-i-auto-sync-my-atuin-history-to-fish-history/).
+{{< /notice >}}
+
 I have made an [post in the past](/posts/2023-08-12-how-sync-your-shell-history-with-atuin-in-nix/)
 about how you can set up [Atuin](https://atuin.sh/) to sync share history across multiple devices.
 
