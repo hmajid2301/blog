@@ -1,7 +1,6 @@
 ---
 title: Why I Built My Own Hugo Theme For This Blog
 date: 2026-12-01
-canonicalURL: https://haseebmajid.dev/posts/2026-12-01-why-i-built-my-own-hugo-theme-for-this-blog
 draft: true
 tags:
   - hugo
