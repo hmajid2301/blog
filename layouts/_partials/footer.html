@@ -92,6 +92,11 @@
 <script defer src="{{ $prefetch.RelPermalink }}" integrity="{{ $prefetch.Data.Integrity }}"></script>
 {{- end }}
 
+{{- if .Store.Get "hasSimdLanes" }}
+{{- $simd := resources.Get "js/simd-lanes.js" | minify | fingerprint }}
+<script defer src="{{ $simd.RelPermalink }}" integrity="{{ $simd.Data.Integrity }}"></script>
+{{- end }}
+
 {{- range slice "js/code-tabs.js" "js/lite-youtube.js" "js/sidenotes.js" "js/reduced-motion.js" }}
 {{- $component := resources.Get . | minify | fingerprint }}
 <script defer src="{{ $component.RelPermalink }}" integrity="{{ $component.Data.Integrity }}"></script>

@@ -1,0 +1,71 @@
+{{- .Page.Store.Set "hasSimdLanes" true -}}
+<style>
+.simd-lanes{scroll-margin-top:6rem}
+.simd-board{display:block;width:100%;height:auto;margin:.5rem 0 1rem;font:600 22px var(--lab-mono);fill:var(--lab-text)}
+.simd-board .col-header{font-size:23px;font-weight:800}
+.simd-board .step-label{font-weight:800;fill:var(--lab-accent)}
+.simd-board .lane-label{fill:var(--lab-muted);font-size:19px}
+.simd-board .reg-frame{fill:none;stroke:var(--lab-rule);stroke-dasharray:3 7}
+.simd-board .real rect{fill:var(--lab-accent)}
+.simd-board .real text{fill:var(--lab-bg)}
+.simd-board .pad rect{fill:var(--lab-card);stroke:var(--lab-muted);stroke-width:2;stroke-dasharray:6 5}
+.simd-board .pad text{fill:var(--lab-muted)}
+.simd-board .plus{fill:var(--lab-muted)}
+.simd-board .arrow{fill:var(--lab-accent)}
+.simd-board .timeline-step{opacity:0;transition:opacity .18s ease}
+.simd-board .timeline-step.default-step{opacity:1}
+.simd-board .timeline-step.active-tick{opacity:1}
+.simd-lanes .step-buttons{display:flex;flex-wrap:wrap;gap:.5rem}
+.simd-lanes button{border:1px solid var(--lab-rule);border-radius:.3rem;padding:.35rem .65rem;color:var(--lab-text)}
+.simd-lanes button[aria-disabled=true]{opacity:.5}
+.simd-lanes [hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.simd-board .timeline-step{transition:none}}
+</style>
+<figure class="simd-lanes">
+<h3>Watch one instruction add eight pairs</h3>
+  <svg class="simd-board" viewBox="0 0 640 486" role="img" aria-labelledby="simd-title-{{ .Ordinal }} simd-desc-{{ .Ordinal }}">
+    <title id="simd-title-{{ .Ordinal }}">A SIMD loop adding 19 pairs of float32 values with an eight-lane vector</title>
+    <desc id="simd-desc-{{ .Ordinal }}">Iteration one loads A[0] to A[7] and B[0] to B[7] and writes C[0] to C[7]. Iteration two does the same for indices 8 to 15. The tail iteration loads the last three values into lanes zero to two, fills the remaining lanes with zeros, and only stores the three real results.</desc>
+    <text class="col-header" text-anchor="middle" x="155" y="40">Input A</text>
+    <text class="col-header" text-anchor="middle" x="236" y="40">+</text>
+    <text class="col-header" text-anchor="middle" x="317" y="40">Input B</text>
+    <text class="col-header" text-anchor="middle" x="401" y="40">add</text>
+    <text class="col-header" text-anchor="middle" x="485" y="40">Output C</text>
+    {{- range $lane := seq 0 7 }}
+    {{- $y := add 60 (mul $lane 48) }}
+    <text class="lane-label" x="12" y="{{ add $y 27 }}">lane {{ $lane }}</text>
+    <text class="plus" text-anchor="middle" x="236" y="{{ add $y 26 }}">+</text>
+    <text class="arrow" text-anchor="middle" x="401" y="{{ add $y 26 }}">→</text>
+    {{- end }}
+    <rect class="reg-frame" x="84" y="50" width="478" height="398" rx="10"/>
+    {{- $steps := slice (dict "label" "Iteration 1 · indices 0–7" "from" 0) (dict "label" "Iteration 2 · indices 8–15" "from" 8) (dict "label" "Iteration 3 (tail) · indices 16–18" "from" 16) }}
+    {{- range $si, $s := $steps }}
+    <g class="timeline-step{{ if eq $si 0 }} default-step{{ end }}" data-step="{{ $si }}">
+      <text class="step-label" text-anchor="end" x="636" y="24">{{ $s.label }}</text>
+      {{- range $lane := seq 0 7 }}
+      {{- $y := add 60 (mul $lane 48) }}
+      {{- $idx := add $s.from $lane }}
+      {{- $pad := and (eq $si 2) (ge $lane 3) }}
+      <g class="{{ if $pad }}pad{{ else }}real{{ end }}">
+        <rect x="90" y="{{ $y }}" width="130" height="40" rx="5"/>
+        <text text-anchor="middle" x="155" y="{{ add $y 26 }}">{{ if $pad }}0{{ else }}A[{{ $idx }}]{{ end }}</text>
+        <rect x="252" y="{{ $y }}" width="130" height="40" rx="5"/>
+        <text text-anchor="middle" x="317" y="{{ add $y 26 }}">{{ if $pad }}0{{ else }}B[{{ $idx }}]{{ end }}</text>
+        <rect x="420" y="{{ $y }}" width="130" height="40" rx="5"/>
+        <text text-anchor="middle" x="485" y="{{ add $y 26 }}">{{ if $pad }}not stored{{ else }}C[{{ $idx }}]{{ end }}</text>
+      </g>
+      {{- end }}
+    </g>
+    {{- end }}
+  </svg>
+<figcaption>
+  <p>Both slices hold 19 <code>float32</code> values. Step through the loop the way the vector sees it.</p>
+<p class="step-caption" aria-live="polite" hidden></p>
+<ol class="step-transcript">
+<li>One vector add loads eight pairs into the lanes and writes C[0] to C[7].</li>
+<li>Same again, the next eight pairs become C[8] to C[15].</li>
+<li>Only three elements are left. The partial load fills the five unused lanes with zeros, and the partial store writes only the three real results.</li>
+</ol>
+<div class="step-buttons" hidden><button type="button">← Previous</button><button type="button">Next →</button><button type="button">Restart</button></div>
+</figcaption>
+</figure>

@@ -26,6 +26,8 @@ Indices 8–15   → add 8 pairs, write 8 results
 Indices 16–18  → add the last 3 pairs, write only 3 results
 ```
 
+{{< simd-lanes >}}
+
 That last bit is called the *tail*. In the version I walked through, the partial load fills the five unused
 lanes with zeros. The partial store only writes the three real results. Padding the vector doesn't mean
 there are five more elements in the slice.
