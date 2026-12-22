@@ -1,6 +1,7 @@
 ---
 title: My Year in Review 2026
 date: "2027-01-01"
+draft: true
 tags:
   - review
 series:
@@ -31,13 +32,19 @@ Third year running, so I'm officially retiring it from the list (more below).
 
 ## Fun Metrics
 
-- 📝 **15 posts** published (+1 still in draft)
+- 📝 **16 posts** published (+2 still in draft)
+- 🧠 **6 TILs** among them
+- ✍️ **14,182 words** across this year's posts
+- 🎨 **1 Hugo theme** built from scratch, this blog's v5
+- 💻 **2,734 commits** across all projects (up from 1,208 last year)
+- 🚀 **3 new side projects**: LettuceGo, Goroutinely and GoThreads
 - 🎤 **4 talks** given
 - 🚗 **1 driving test** passed (finally)
 - 🏊 **Still can't drown** thanks to weekly swimming lessons
 - 📚 **28 books** read (goal was 20)
 - 🪴 **1** new hobby: gardening
-<!-- TODO: commits or whatever else you want to count -->
+- 🍓 **2 strawberries** grown (yes, two)
+- 🥒 **2 cucumbers** grown (also two)
 
 ## Conference Talks
 
@@ -99,8 +106,8 @@ stepper](/posts/2026-12-09-learning-notes-why-eight-floats-at-a-time/), where a 
 ## Go Performance
 
 The other big theme of the year was a proper rabbit hole into Go performance. It started with wanting to know
-where Go programs actually spend their time, and somewhere along the way it spawned three posts, a talk and
-three new side projects (more below). The posts:
+where Go programs actually spend their time, and somewhere along the way it spawned three posts and a talk.
+The posts:
 
 - [Authorization with Postgres RLS](/posts/2026-08-15-how-i-implemented-authorization-in-my-go-app-with-rls-postgres/),
   with LettuceGo as the example
@@ -124,9 +131,10 @@ things I wish I'd tried years ago.
 
 ### Goroutinely and GoThreads
 
-Two more Go projects that fell out of the performance rabbit hole above, both running in the homelab behind
-PocketID.
-<!-- TODO: one line each on what goroutinely and gothreads actually do -->
+Two more Go apps, both named for the pun before the feature list. Goroutinely is a cozy self-hosted
+habit tracker with a "year in pixels" mood view, streaks and goals. GoThreads is a wardrobe app:
+photograph your clothes, a local vision model tags each item, and it suggests outfits from what you
+own. Both running in the homelab behind PocketID.
 
 ### YouTube
 
